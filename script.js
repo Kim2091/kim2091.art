@@ -1,116 +1,87 @@
-// Neural Network Background Animation
-class NeuralNetwork {
-    constructor(canvas) {
-        this.canvas = canvas;
-        this.ctx = canvas.getContext('2d');
-        this.particles = [];
-        this.connections = [];
-        this.mouse = { x: null, y: null };
-        this.animationId = null;
+// Interactive Hero Scene Switcher
+function initHeroSwitcher() {
+    const layers = Array.from(document.querySelectorAll('.hero-bg-layer'));
+    const buttons = Array.from(document.querySelectorAll('.scene-btn'));
+    const labelEl = document.getElementById('hero-scene-label');
+    if (!layers.length || !buttons.length) return;
 
-        this.resize();
-        this.init();
-        this.bindEvents();
-        this.animate();
-    }
+    let activeIndex = 0;
+    let timer = null;
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    resize() {
-        this.canvas.width = window.innerWidth;
-        this.canvas.height = window.innerHeight;
-        this.centerX = this.canvas.width / 2;
-        this.centerY = this.canvas.height / 2;
-    }
-
-    init() {
-        const particleCount = Math.min(Math.floor(window.innerWidth / 30), 100);
-        this.particles = [];
-
-        for (let i = 0; i < particleCount; i++) {
-            this.particles.push({
-                x: Math.random() * this.canvas.width,
-                y: Math.random() * this.canvas.height,
-                vx: (Math.random() - 0.5) * 0.5,
-                vy: (Math.random() - 0.5) * 0.5,
-                radius: Math.random() * 2 + 1,
-                color: Math.random() > 0.5 ? '#10b981' : '#3b82f6'
-            });
+    function selectScene(index) {
+        activeIndex = index % layers.length;
+        layers.forEach((layer, i) => {
+            layer.classList.toggle('is-active', i === activeIndex);
+        });
+        buttons.forEach((btn, i) => {
+            const active = i === activeIndex;
+            btn.classList.toggle('is-active', active);
+            btn.setAttribute('aria-pressed', String(active));
+        });
+        if (labelEl) {
+            labelEl.textContent = buttons[activeIndex].getAttribute('data-scene-title') || '';
         }
     }
 
-    bindEvents() {
-        window.addEventListener('resize', () => {
-            this.resize();
-            this.init();
-        });
-
-        this.canvas.addEventListener('mousemove', (e) => {
-            this.mouse.x = e.clientX;
-            this.mouse.y = e.clientY;
-        });
-
-        this.canvas.addEventListener('mouseleave', () => {
-            this.mouse.x = null;
-            this.mouse.y = null;
-        });
+    function startAutoCycle() {
+        if (prefersReducedMotion) return;
+        stopAutoCycle();
+        timer = window.setInterval(() => {
+            selectScene(activeIndex + 1);
+        }, 7000);
     }
 
-    animate() {
-        this.ctx.fillStyle = 'rgba(17, 24, 39, 0.1)';
-        this.ctx.fillRect(0, 0, this.canvas.width, this.canvas.height);
-
-        // Update and draw particles
-        this.particles.forEach((particle, i) => {
-            // Update position
-            particle.x += particle.vx;
-            particle.y += particle.vy;
-
-            // Boundary check
-            if (particle.x < 0 || particle.x > this.canvas.width) particle.vx *= -1;
-            if (particle.y < 0 || particle.y > this.canvas.height) particle.vy *= -1;
-
-            // Mouse interaction
-            if (this.mouse.x !== null) {
-                const dx = this.mouse.x - particle.x;
-                const dy = this.mouse.y - particle.y;
-                const dist = Math.sqrt(dx * dx + dy * dy);
-                if (dist < 150) {
-                    particle.vx += dx * 0.0001;
-                    particle.vy += dy * 0.0001;
-                }
-            }
-
-            // Draw particle
-            this.ctx.beginPath();
-            this.ctx.arc(particle.x, particle.y, particle.radius, 0, Math.PI * 2);
-            this.ctx.fillStyle = particle.color;
-            this.ctx.fill();
-
-            // Draw connections
-            this.particles.slice(i + 1).forEach(other => {
-                const dx = particle.x - other.x;
-                const dy = particle.y - other.y;
-                const dist = Math.sqrt(dx * dx + dy * dy);
-
-                if (dist < 150) {
-                    this.ctx.beginPath();
-                    this.ctx.moveTo(particle.x, particle.y);
-                    this.ctx.lineTo(other.x, other.y);
-                    const alpha = (1 - dist / 150) * 0.3;
-                    this.ctx.strokeStyle = `rgba(16, 185, 129, ${alpha})`;
-                    this.ctx.lineWidth = 0.5;
-                    this.ctx.stroke();
-                }
-            });
-        });
-
-        this.animationId = requestAnimationFrame(() => this.animate());
-    }
-
-    destroy() {
-        if (this.animationId) {
-            cancelAnimationFrame(this.animationId);
+    function stopAutoCycle() {
+        if (timer !== null) {
+            window.clearInterval(timer);
+            timer = null;
         }
     }
+
+    buttons.forEach((btn, idx) => {
+        btn.addEventListener('click', () => {
+            selectScene(idx);
+            startAutoCycle();
+        });
+    });
+
+    const hero = document.getElementById('hero');
+    if (hero) {
+        hero.addEventListener('mouseenter', stopAutoCycle);
+        hero.addEventListener('mouseleave', startAutoCycle);
+    }
+
+    selectScene(0);
+    startAutoCycle();
+}
+
+// Gallery filter tabs
+function initGalleryTabs() {
+    const tabs = Array.from(document.querySelectorAll('.gallery-tab'));
+    const panels = Array.from(document.querySelectorAll('.gallery-panel'));
+    if (!tabs.length || !panels.length) return;
+
+    function activate(tabId) {
+        tabs.forEach(tab => {
+            const active = tab.getAttribute('data-tab-target') === tabId;
+            tab.classList.toggle('is-active', active);
+            tab.setAttribute('aria-selected', String(active));
+        });
+        panels.forEach(panel => {
+            const active = panel.getAttribute('data-tab-panel') === tabId;
+            panel.classList.toggle('is-active', active);
+            panel.hidden = !active;
+        });
+    }
+
+    tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+            activate(tab.getAttribute('data-tab-target'));
+        });
+    });
+
+    activate(tabs[0].getAttribute('data-tab-target'));
 }
 
 // Fetch GitHub star counts dynamically
@@ -126,8 +97,7 @@ async function updateGitHubStars() {
                 element.textContent = data.stargazers_count.toLocaleString();
             }
         } catch (error) {
-            console.log(`Could not fetch stars for ${repo}:`, error);
-            // Keep the fallback hardcoded value
+            // Keep fallback value silently
         }
     }
 }
@@ -143,17 +113,13 @@ async function updateDiscordMembers() {
             if (response.ok) {
                 const data = await response.json();
                 const count = data.approximate_member_count;
-                let formatted;
-                if (count >= 1000) {
-                    formatted = (count / 1000).toFixed(1).replace(/\.0$/, '') + 'k';
-                } else {
-                    formatted = count.toString();
-                }
-                element.textContent = formatted + ' members';
+                const formatted = count >= 1000
+                    ? (count / 1000).toFixed(1).replace(/\.0$/, '') + 'k'
+                    : count.toString();
+                element.textContent = `${formatted} members`;
             }
         } catch (error) {
-            console.log(`Could not fetch Discord members for ${inviteCode}:`, error);
-            // Keep the fallback hardcoded value
+            // Keep fallback value silently
         }
     }
 }
@@ -169,7 +135,6 @@ function initMobileMenu() {
         toggle.setAttribute('aria-expanded', String(open));
     });
 
-    // Close after choosing a section
     menu.querySelectorAll('a').forEach(link => {
         link.addEventListener('click', () => {
             menu.classList.add('hidden');
@@ -178,7 +143,7 @@ function initMobileMenu() {
     });
 }
 
-// Lightbox
+// Lightbox viewer
 function initLightbox() {
     const lightbox = document.getElementById('lightbox');
     if (!lightbox) return;
@@ -206,7 +171,7 @@ function initLightbox() {
 
     function open(item) {
         const galleryName = item.getAttribute('data-gallery');
-        group = Array.from(document.querySelectorAll(`.gallery-item[data-gallery="${galleryName}"][data-full]`));
+        group = Array.from(document.querySelectorAll(`[data-gallery="${galleryName}"][data-full]`));
         show(group.indexOf(item));
         lightbox.classList.remove('hidden');
         document.body.style.overflow = 'hidden';
@@ -219,7 +184,7 @@ function initLightbox() {
         document.body.style.overflow = '';
     }
 
-    document.querySelectorAll('.gallery-item[data-full]').forEach(item => {
+    document.querySelectorAll('[data-full]').forEach(item => {
         item.addEventListener('click', () => open(item));
     });
 
@@ -233,6 +198,33 @@ function initLightbox() {
         if (e.key === 'Escape') close();
         if (e.key === 'ArrowLeft') show(index - 1);
         if (e.key === 'ArrowRight') show(index + 1);
+    });
+}
+
+// Copy Litecoin address button
+function initCopyAddress() {
+    const btn = document.getElementById('copy-ltc-btn');
+    const code = document.getElementById('ltc-address');
+    if (!btn || !code) return;
+
+    btn.addEventListener('click', async () => {
+        const addr = code.textContent.trim();
+        try {
+            await navigator.clipboard.writeText(addr);
+        } catch {
+            const range = document.createRange();
+            range.selectNodeContents(code);
+            const sel = window.getSelection();
+            sel.removeAllRanges();
+            sel.addRange(range);
+            document.execCommand('copy');
+            sel.removeAllRanges();
+        }
+        const original = btn.textContent;
+        btn.textContent = 'Copied!';
+        window.setTimeout(() => {
+            btn.textContent = original;
+        }, 1800);
     });
 }
 
@@ -253,23 +245,21 @@ function initScrollReveal() {
                 observer.unobserve(entry.target);
             }
         });
-    }, { threshold: 0.1 });
+    }, { threshold: 0.08 });
 
     sections.forEach(s => observer.observe(s));
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-    const canvas = document.getElementById('neuralCanvas');
-    if (canvas) {
-        new NeuralNetwork(canvas);
-    }
-
     if (typeof feather !== 'undefined') {
         feather.replace();
     }
 
+    initHeroSwitcher();
+    initGalleryTabs();
     initMobileMenu();
     initLightbox();
+    initCopyAddress();
     initScrollReveal();
     updateGitHubStars();
     updateDiscordMembers();

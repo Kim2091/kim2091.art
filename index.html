@@ -3,10 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>sparkles ✨ | AI Upscaling & Remix Plus</title>
-    <meta name="description" content="sparkles ✨ (Kim2091) — AI upscaling developer and lead developer of Remix Plus, a community fork of NVIDIA's RTX Remix, with the Numos atmosphere system. Creator of UltraSharp, AnimeSharp, TFDAT, and VapourKit.">
+    <title>sparkles ✨ | New Vegas RTX, Fallout 4 RTX, Remix Plus &amp; AI Upscaling</title>
+    <meta name="description" content="sparkles (Kim2091): creator of New Vegas RTX and Fallout 4 RTX, lead developer of Remix Plus and the Numos atmosphere engine, plus VapourKit and ethically trained AI upscaling models.">
+    <meta property="og:title" content="sparkles ✨ | Path-Traced Game Mods, Remix Plus &amp; AI Upscaling">
+    <meta property="og:description" content="New Vegas RTX, Fallout 4 RTX, Remix Plus with the Numos atmosphere engine, VapourKit, and ethically trained AI upscaling models by Kim2091.">
+    <meta property="og:image" content="https://www.kim2091.art/resources/gallery/fo4-power-armor.webp">
+    <meta property="og:type" content="website">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">
-    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600;1,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/feather-icons"></script>
     <script>
@@ -15,626 +21,776 @@
             theme: {
                 extend: {
                     colors: {
-                        primary: {
-                            50: '#ecfdf5',
-                            100: '#d1fae5',
-                            200: '#a7f3d0',
-                            300: '#6ee7b7',
-                            400: '#34d399',
-                            500: '#10b981',
-                            600: '#059669',
-                            700: '#047857',
-                            800: '#065f46',
-                            900: '#064e3b',
+                        obsidian: '#090a10',
+                        surface: '#11131d',
+                        sparkle: {
+                            100: '#fce7f0',
+                            200: '#fbd0e2',
+                            300: '#f6b8d0',
+                            400: '#f472b6',
+                            500: '#ec4899',
                         },
-                        secondary: {
-                            50: '#eff6ff',
-                            100: '#dbeafe',
-                            200: '#bfdbfe',
-                            300: '#93c5fd',
-                            400: '#60a5fa',
-                            500: '#3b82f6',
-                            600: '#2563eb',
-                            700: '#1d4ed8',
-                            800: '#1e40af',
-                            900: '#1e3a8a',
-                        }
-                    },
-                    animation: {
-                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-                        'float': 'float 6s ease-in-out infinite',
-                        'glow': 'glow 2s ease-in-out infinite alternate',
-                    },
-                    keyframes: {
-                        float: {
-                            '0%, 100%': { transform: 'translateY(0)' },
-                            '50%': { transform: 'translateY(-20px)' },
+                        wasteland: {
+                            300: '#fcd34d',
+                            400: '#fbbf24',
+                            500: '#f59e0b',
                         },
-                        glow: {
-                            '0%': { boxShadow: '0 0 5px rgba(16, 185, 129, 0.5), 0 0 10px rgba(16, 185, 129, 0.3)' },
-                            '100%': { boxShadow: '0 0 20px rgba(16, 185, 129, 0.8), 0 0 30px rgba(16, 185, 129, 0.5)' }
+                        vapor: {
+                            300: '#7dd3fc',
+                            400: '#38bdf8',
+                            500: '#0ea5e9',
                         }
                     }
                 }
             }
         }
     </script>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-gray-900 text-gray-100 antialiased transition-colors duration-300">
+<body class="bg-obsidian text-gray-100 antialiased">
 
     <!-- Navbar -->
-    <header class="fixed top-0 inset-x-0 z-40 bg-gray-900/80 backdrop-blur-md border-b border-gray-800">
+    <header class="fixed top-0 inset-x-0 z-40 bg-obsidian/80 backdrop-blur-xl border-b border-white/10">
         <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16">
-                <a href="#hero" class="text-lg font-bold tracking-tight">
-                    sparkles <span class="text-primary-400">✨</span>
-                    <span class="text-gray-500 text-sm font-normal font-mono ml-1">/ Kim2091</span>
+                <a href="#hero" class="inline-flex items-center gap-2 group">
+                    <svg class="w-4 h-4 text-sparkle-300 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 1.5L14.4 9.6L22.5 12L14.4 14.4L12 22.5L9.6 14.4L1.5 12L9.6 9.6L12 1.5Z"/>
+                    </svg>
+                    <span class="font-display italic text-2xl font-semibold tracking-tight text-white group-hover:text-sparkle-200 transition-colors">sparkles</span>
+                    <span class="text-gray-500 text-xs font-mono-code ml-0.5">/ Kim2091</span>
                 </a>
-                <div class="hidden md:flex items-center gap-8 text-sm text-gray-300">
-                    <a href="#about" class="hover:text-primary-400 transition-colors">About</a>
-                    <a href="#gallery" class="hover:text-primary-400 transition-colors">Gallery</a>
-                    <a href="#projects" class="hover:text-primary-400 transition-colors">Projects</a>
-                    <a href="#community" class="hover:text-primary-400 transition-colors">Community</a>
-                    <a href="#contact" class="hover:text-primary-400 transition-colors">Contact</a>
-                    <a href="https://ko-fi.com/kim20913944" target="_blank" rel="noopener" class="px-4 py-2 bg-primary-600 hover:bg-primary-500 rounded-lg font-semibold text-white transition-colors">Support Me</a>
+                <div class="hidden md:flex items-center gap-7 text-sm font-medium text-gray-300">
+                    <a href="#mods" class="hover:text-sparkle-300 transition-colors">Game Mods</a>
+                    <a href="#remix-plus" class="hover:text-sparkle-300 transition-colors">Remix Plus</a>
+                    <a href="#gallery" class="hover:text-sparkle-300 transition-colors">Gallery</a>
+                    <a href="#ai-tools" class="hover:text-sparkle-300 transition-colors">AI &amp; Tools</a>
+                    <a href="#community" class="hover:text-sparkle-300 transition-colors">Community</a>
+                    <a href="#support" class="px-4 py-2 bg-sparkle-300 hover:bg-sparkle-200 text-obsidian rounded-full font-semibold transition-colors">Support Me</a>
                 </div>
                 <button id="menu-toggle" class="md:hidden p-2 text-gray-300 hover:text-white" aria-label="Toggle menu" aria-expanded="false">
                     <i data-feather="menu" class="w-6 h-6"></i>
                 </button>
             </div>
         </nav>
-        <div id="mobile-menu" class="hidden md:hidden border-t border-gray-800 bg-gray-900/95 backdrop-blur-md">
-            <div class="px-4 py-4 flex flex-col gap-4 text-gray-300">
-                <a href="#about" class="hover:text-primary-400 transition-colors">About</a>
-                <a href="#gallery" class="hover:text-primary-400 transition-colors">Gallery</a>
-                <a href="#projects" class="hover:text-primary-400 transition-colors">Projects</a>
-                <a href="#community" class="hover:text-primary-400 transition-colors">Community</a>
-                <a href="#contact" class="hover:text-primary-400 transition-colors">Contact</a>
-                <a href="https://ko-fi.com/kim20913944" target="_blank" rel="noopener" class="px-4 py-2 bg-primary-600 hover:bg-primary-500 rounded-lg font-semibold text-white transition-colors text-center">Support Me</a>
+        <div id="mobile-menu" class="hidden md:hidden border-t border-white/10 bg-obsidian/95 backdrop-blur-xl">
+            <div class="px-4 py-4 flex flex-col gap-3 text-gray-300 text-sm font-medium">
+                <a href="#mods" class="py-1 hover:text-sparkle-300 transition-colors">Game Mods</a>
+                <a href="#remix-plus" class="py-1 hover:text-sparkle-300 transition-colors">Remix Plus</a>
+                <a href="#gallery" class="py-1 hover:text-sparkle-300 transition-colors">Gallery</a>
+                <a href="#ai-tools" class="py-1 hover:text-sparkle-300 transition-colors">AI &amp; Tools</a>
+                <a href="#community" class="py-1 hover:text-sparkle-300 transition-colors">Community</a>
+                <a href="#support" class="mt-2 px-4 py-2.5 bg-sparkle-300 hover:bg-sparkle-200 text-obsidian rounded-full font-semibold text-center transition-colors">Support Me</a>
             </div>
         </div>
     </header>
 
     <main>
-        <!-- Hero Section -->
-        <section id="hero" class="relative min-h-screen flex items-center overflow-hidden pt-16">
-            <!-- Animated Background Canvas -->
-            <canvas id="neuralCanvas" class="absolute inset-0 w-full h-full opacity-40"></canvas>
+        <!-- Full-Bleed Cinematic Hero -->
+        <section id="hero" class="relative min-h-[min(92vh,860px)] flex items-center overflow-hidden pt-20 pb-14">
+            <!-- Crossfading 1080p/1440p Path-Traced Backdrops -->
+            <div class="hero-bg-layer is-active" style="background-image: url('resources/gallery/fo4-power-armor.webp');" aria-hidden="true"></div>
+            <div class="hero-bg-layer" style="background-image: url('resources/gallery/fnv-strip-dusk.webp');" aria-hidden="true"></div>
+            <div class="hero-bg-layer" style="background-image: url('resources/gallery/fo4-prydwen.webp');" aria-hidden="true"></div>
+            <div class="hero-scrim" aria-hidden="true"></div>
 
-            <!-- Gradient Overlay -->
-            <div class="absolute inset-0 bg-gradient-to-b from-transparent via-gray-900/50 to-gray-900"></div>
-
-            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-16">
-                <div class="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
-                    <!-- Left: text -->
-                    <div class="text-center lg:text-left">
-                        <p class="text-lg text-gray-400 mb-3">Hello 👋</p>
-                        <h1 class="text-4xl sm:text-5xl font-bold mb-3">
-                            I'm <span class="bg-gradient-to-r from-primary-400 via-secondary-400 to-primary-400 bg-clip-text text-transparent animate-gradient">sparkles ✨</span>
-                        </h1>
-                        <p class="text-base sm:text-lg text-gray-300 mb-4">also known as <span class="text-primary-400 font-mono font-semibold">Kim2091</span></p>
-                        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-100 mb-6 tracking-tight">
-                            AI Upscaling & Remix Plus Developer
-                        </h2>
-                        <p class="text-lg text-gray-400 max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed">
-                            I train <span class="text-primary-400 font-semibold">upscaling and restoration</span> models,
-                            lead development of <span class="text-secondary-400 font-semibold">Remix Plus</span> — a community fork of NVIDIA's RTX Remix —
-                            and build free tools to make your images, videos, and games look their best.
-                        </p>
-
-                        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center mb-10">
-                            <a href="#gallery" class="group relative px-8 py-4 bg-primary-600 hover:bg-primary-500 rounded-xl font-semibold transition-all duration-300 overflow-hidden">
-                                <div class="absolute inset-0 bg-gradient-to-r from-secondary-600 to-primary-600 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                                <span class="relative flex items-center gap-2">
-                                    See My Work
-                                    <i data-feather="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
-                                </span>
-                            </a>
-                            <a href="#support" class="px-8 py-4 bg-gray-800 hover:bg-gray-700 border border-gray-700 rounded-xl font-semibold transition-all duration-300 flex items-center gap-2">
-                                <i data-feather="heart" class="w-5 h-5"></i>
-                                Support Me
-                            </a>
-                        </div>
-
-                        <!-- Social Links -->
-                        <div class="flex flex-wrap justify-center lg:justify-start gap-4">
-                            <a href="https://github.com/Kim2091" target="_blank" rel="noopener" class="p-3 bg-gray-800 hover:bg-gray-700 rounded-full border border-gray-700 hover:border-primary-500 transition-all duration-300 group" title="GitHub">
-                                <svg class="w-5 h-5 text-gray-400 group-hover:text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                            </a>
-                            <a href="https://bsky.app/profile/itssparkles.bsky.social" target="_blank" rel="noopener" class="p-3 bg-gray-800 hover:bg-gray-700 rounded-full border border-gray-700 hover:border-sky-500 transition-all duration-300 group" title="Bluesky" aria-label="Bluesky">
-                                <svg class="w-5 h-5 text-gray-400 group-hover:text-sky-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg>
-                            </a>
-                            <a href="https://www.youtube.com/@Kim2091" target="_blank" rel="noopener" class="p-3 bg-gray-800 hover:bg-gray-700 rounded-full border border-gray-700 hover:border-red-500 transition-all duration-300 group" title="YouTube" aria-label="YouTube">
-                                <svg class="w-5 h-5 text-gray-400 group-hover:text-red-400" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                            </a>
-                            <a href="https://huggingface.co/Kim2091" target="_blank" rel="noopener" class="p-3 bg-gray-800 hover:bg-gray-700 rounded-full border border-gray-700 hover:border-secondary-500 transition-all duration-300 group" title="Hugging Face">
-                                <svg class="w-5 h-5 text-gray-400 group-hover:text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
-                            </a>
-                            <a href="https://civitai.com/user/Kim2091" target="_blank" rel="noopener" class="p-3 bg-gray-800 hover:bg-gray-700 rounded-full border border-gray-700 hover:border-purple-500 transition-all duration-300 group" title="Civitai">
-                                <i data-feather="image" class="w-5 h-5 text-gray-400 group-hover:text-purple-400"></i>
-                            </a>
-                            <a href="https://ko-fi.com/kim20913944" target="_blank" rel="noopener" class="p-3 bg-gray-800 hover:bg-gray-700 rounded-full border border-gray-700 hover:border-pink-500 transition-all duration-300 group" title="Ko-fi">
-                                <img src="resources/kofi_symbol.svg" alt="Ko-fi" class="w-5 h-5 group-hover:brightness-125 transition-all">
-                            </a>
-                            <a href="https://www.patreon.com/c/sparkles1" target="_blank" rel="noopener" class="p-3 bg-gray-800 hover:bg-gray-700 rounded-full border border-gray-700 hover:border-red-500 transition-all duration-300 group" title="Patreon">
-                                <svg class="w-5 h-5 text-gray-400 group-hover:text-red-400" fill="currentColor" viewBox="0 0 24 24"><path d="M22.957 7.21c-.004-3.064-2.391-5.576-5.191-6.482-3.478-1.125-8.064-.962-11.384.604C2.357 3.231 1.093 7.391 1.046 11.54c-.039 3.411.302 12.396 5.369 12.46 3.765.047 4.326-4.804 6.068-7.141 1.24-1.662 2.836-2.132 4.801-2.618 3.376-.836 5.678-3.501 5.673-7.031Z"/></svg>
-                            </a>
-                        </div>
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-10 lg:py-16">
+                <div class="max-w-2xl">
+                    <!-- Eyebrow pill -->
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-obsidian/70 backdrop-blur-md border border-sparkle-300/30 text-sparkle-200 text-[11px] sm:text-xs font-mono-code tracking-wider uppercase mb-6">
+                        <svg class="w-3.5 h-3.5 text-sparkle-300 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12 1.5L14.4 9.6L22.5 12L14.4 14.4L12 22.5L9.6 14.4L1.5 12L9.6 9.6L12 1.5Z"/>
+                        </svg>
+                        <span>Game Mods &middot; Remix Plus &middot; AI Upscaling</span>
                     </div>
 
-                    <!-- Right: glowing framed screenshot -->
-                    <div class="flex justify-center lg:justify-end">
-                        <div class="relative w-full max-w-md sm:max-w-lg lg:max-w-xl">
-                            <div class="absolute -inset-6 bg-gradient-to-tr from-primary-500 to-secondary-500 rounded-3xl blur-3xl opacity-30"></div>
-                            <div class="relative bg-gradient-to-tr from-primary-500 via-secondary-500 to-primary-400 rounded-3xl p-1.5 animate-pulse-slow">
-                                <div class="bg-gray-900 rounded-[1.125rem] overflow-hidden">
-                                    <img src="resources/gallery/numos3.webp" alt="Numos volumetric clouds over a Red Rocket station in Fallout 4 with Remix Plus" class="w-full h-auto">
+                    <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1 mb-3">
+                        <h1 class="font-display italic text-5xl sm:text-6xl lg:text-7xl font-semibold text-white tracking-tight leading-none">
+                            Sparkles' Haven
+                        </h1>
+                        <span class="text-sparkle-300 font-mono-code text-sm sm:text-base">/ Kim2091</span>
+                    </div>
+
+                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-100 tracking-tight leading-tight mb-5">
+                        Bringing real-time path tracing to classic worlds.
+                    </h2>
+
+                    <p class="text-base sm:text-lg text-gray-300 leading-relaxed mb-8 max-w-xl">
+                        Creator of <strong class="text-white font-semibold">New Vegas RTX</strong> and
+                        <strong class="text-white font-semibold">Fallout 4 RTX</strong>, lead developer of
+                        <strong class="text-sparkle-200 font-semibold">Remix Plus</strong> and the
+                        <strong class="text-sparkle-200 font-semibold">Numos</strong> atmosphere system,
+                        plus free ethically trained AI upscaling models and VapourKit.
+                    </p>
+
+                    <!-- Primary CTAs -->
+                    <div class="flex flex-wrap gap-3.5 mb-9">
+                        <a href="#mods" class="inline-flex items-center gap-2 px-6 py-3.5 bg-sparkle-300 hover:bg-sparkle-200 text-obsidian rounded-xl font-bold text-sm sm:text-base transition-all shadow-lg shadow-sparkle-500/20">
+                            <span>Explore Game Mods</span>
+                            <i data-feather="arrow-down-right" class="w-4 h-4"></i>
+                        </a>
+                        <a href="https://youtu.be/6_8GXlrbvDI" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-6 py-3.5 bg-obsidian/75 hover:bg-surface backdrop-blur-md border border-white/15 hover:border-sparkle-300/50 text-white rounded-xl font-semibold text-sm sm:text-base transition-all">
+                            <i data-feather="play-circle" class="w-4 h-4 text-sparkle-300"></i>
+                            <span>Watch 1.3.0 Showcase</span>
+                        </a>
+                        <a href="#support" class="inline-flex items-center gap-2 px-5 py-3.5 bg-white/5 hover:bg-white/10 backdrop-blur-md border border-white/10 text-gray-200 rounded-xl font-semibold text-sm sm:text-base transition-all">
+                            <i data-feather="heart" class="w-4 h-4 text-sparkle-400"></i>
+                            <span>Support</span>
+                        </a>
+                    </div>
+
+                    <!-- Social Links Row -->
+                    <div class="flex flex-wrap items-center gap-3">
+                        <a href="https://github.com/Kim2091" target="_blank" rel="noopener" class="p-2.5 bg-obsidian/75 hover:bg-surface rounded-full border border-white/10 hover:border-sparkle-300/60 transition-all group" title="GitHub" aria-label="GitHub">
+                            <svg class="w-5 h-5 text-gray-300 group-hover:text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                        </a>
+                        <a href="https://bsky.app/profile/itssparkles.bsky.social" target="_blank" rel="noopener" class="p-2.5 bg-obsidian/75 hover:bg-surface rounded-full border border-white/10 hover:border-sky-400/60 transition-all group" title="Bluesky" aria-label="Bluesky">
+                            <svg class="w-5 h-5 text-gray-300 group-hover:text-sky-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg>
+                        </a>
+                        <a href="https://www.youtube.com/@Kim2091" target="_blank" rel="noopener" class="p-2.5 bg-obsidian/75 hover:bg-surface rounded-full border border-white/10 hover:border-red-400/60 transition-all group" title="YouTube" aria-label="YouTube">
+                            <svg class="w-5 h-5 text-gray-300 group-hover:text-red-400" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        </a>
+                        <a href="https://huggingface.co/Kim2091" target="_blank" rel="noopener" class="p-2.5 bg-obsidian/75 hover:bg-surface rounded-full border border-white/10 hover:border-wasteland-400/60 transition-all group" title="Hugging Face" aria-label="Hugging Face">
+                            <svg class="w-5 h-5 text-gray-300 group-hover:text-wasteland-300" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                        </a>
+                        <a href="https://civitai.com/user/Kim2091" target="_blank" rel="noopener" class="p-2.5 bg-obsidian/75 hover:bg-surface rounded-full border border-white/10 hover:border-purple-400/60 transition-all group" title="Civitai" aria-label="Civitai">
+                            <i data-feather="image" class="w-5 h-5 text-gray-300 group-hover:text-purple-300"></i>
+                        </a>
+                        <a href="https://ko-fi.com/kim20913944" target="_blank" rel="noopener" class="p-2.5 bg-obsidian/75 hover:bg-surface rounded-full border border-white/10 hover:border-sparkle-400/60 transition-all group" title="Ko-fi" aria-label="Ko-fi">
+                            <img src="resources/kofi_symbol.svg" alt="Ko-fi" class="w-5 h-5 group-hover:brightness-125 transition-all">
+                        </a>
+                        <a href="https://www.patreon.com/c/sparkles1/membership" target="_blank" rel="noopener" class="p-2.5 bg-obsidian/75 hover:bg-surface rounded-full border border-white/10 hover:border-red-400/60 transition-all group" title="Patreon" aria-label="Patreon">
+                            <svg class="w-5 h-5 text-gray-300 group-hover:text-red-400" fill="currentColor" viewBox="0 0 24 24"><path d="M22.957 7.21c-.004-3.064-2.391-5.576-5.191-6.482-3.478-1.125-8.064-.962-11.384.604C2.357 3.231 1.093 7.391 1.046 11.54c-.039 3.411.302 12.396 5.369 12.46 3.765.047 4.326-4.804 6.068-7.141 1.24-1.662 2.836-2.132 4.801-2.618 3.376-.836 5.678-3.501 5.673-7.031Z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Interactive Hero Scene Switcher -->
+                <div class="mt-12 lg:mt-16 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                    <div class="text-xs font-mono-code text-gray-400 flex items-center gap-2">
+                        <span class="inline-block w-2 h-2 rounded-full bg-sparkle-300"></span>
+                        <span id="hero-scene-label">Fallout 4 RTX: Sanctuary Red Power Armor</span>
+                    </div>
+                    <div class="flex flex-wrap gap-2.5" role="group" aria-label="Switch hero scene">
+                        <button type="button" class="scene-btn is-active" data-scene-title="Fallout 4 RTX: Sanctuary Red Power Armor" aria-pressed="true">
+                            <img src="resources/gallery/fo4-power-armor.webp" alt="" class="w-14 h-9 object-cover rounded-md shrink-0">
+                            <span class="pr-1">
+                                <span class="block text-[11px] font-mono-code text-sparkle-300 uppercase">FO4 RTX</span>
+                                <span class="block text-xs font-semibold text-white">Power Armor</span>
+                            </span>
+                        </button>
+                        <button type="button" class="scene-btn" data-scene-title="New Vegas RTX 1.3.0: New Vegas Strip at Dusk" aria-pressed="false">
+                            <img src="resources/gallery/fnv-strip-dusk.webp" alt="" class="w-14 h-9 object-cover rounded-md shrink-0">
+                            <span class="pr-1">
+                                <span class="block text-[11px] font-mono-code text-wasteland-300 uppercase">FNV RTX</span>
+                                <span class="block text-xs font-semibold text-white">The Strip</span>
+                            </span>
+                        </button>
+                        <button type="button" class="scene-btn" data-scene-title="Fallout 4 RTX: The Prydwen over Boston Harbor" aria-pressed="false">
+                            <img src="resources/gallery/fo4-prydwen.webp" alt="" class="w-14 h-9 object-cover rounded-md shrink-0">
+                            <span class="pr-1">
+                                <span class="block text-[11px] font-mono-code text-sparkle-300 uppercase">FO4 RTX</span>
+                                <span class="block text-xs font-semibold text-white">The Prydwen</span>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="sparkle-rule"></div>
+
+        <!-- Section 1: Flagship Game Mods (Lead Feature) -->
+        <section id="mods" class="py-20 lg:py-28 reveal">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+                    <div>
+                        <p class="text-xs font-mono-code uppercase tracking-widest text-sparkle-300 mb-2">Flagship Projects</p>
+                        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+                            Path-Traced Game Mods
+                        </h2>
+                    </div>
+                    <p class="text-gray-400 max-w-md text-sm sm:text-base">
+                        Full path-traced lighting, physically-based skies, and custom engine bridges built on Remix Plus.
+                    </p>
+                </div>
+
+                <div class="grid lg:grid-cols-2 gap-8">
+                    <!-- New Vegas RTX Card -->
+                    <article class="surface-card rounded-3xl overflow-hidden flex flex-col">
+                        <button type="button" class="relative block w-full overflow-hidden group text-left cursor-zoom-in" data-gallery="featured-fnv" data-full="resources/gallery/fnv-strip-dusk.webp" data-caption="New Vegas RTX 1.3.0: The Strip at dusk under Numos skies">
+                            <img src="resources/gallery/fnv-strip-dusk.webp" alt="New Vegas Strip at dusk in New Vegas RTX" class="w-full aspect-video object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-obsidian/80 via-transparent to-transparent"></div>
+                            <span class="absolute top-4 left-4 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-obsidian/80 backdrop-blur-md border border-emerald-400/40 text-emerald-300 text-xs font-mono-code font-semibold">
+                                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                                RELEASED &middot; v1.3.0 FREE
+                            </span>
+                        </button>
+                        <div class="p-7 sm:p-8 flex-1 flex flex-col">
+                            <div class="flex items-center justify-between gap-3 mb-3">
+                                <h3 class="text-2xl sm:text-3xl font-bold text-white">New Vegas RTX</h3>
+                                <span class="text-xs font-mono-code text-wasteland-300 bg-wasteland-500/10 border border-wasteland-400/25 px-2.5 py-1 rounded-md">Fallout: New Vegas</span>
+                            </div>
+                            <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-5">
+                                Full real-time path tracing across the Mojave Wasteland, powered by Remix Plus and the Numos sky system.
+                                Version 1.3.0 brings reworked Strip and casino interiors, fixed weapon scopes, refractive Stealth Boy rendering, and ongoing compatibility updates.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-7">
+                                <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs text-gray-300">Numos Skies &amp; Clouds</span>
+                                <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs text-gray-300">Reworked Interiors</span>
+                                <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs text-gray-300">Fixed Scopes</span>
+                                <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs text-gray-300">Refractive Stealth Boy</span>
+                            </div>
+                            <div class="mt-auto flex flex-wrap gap-2.5">
+                                <a href="https://www.nexusmods.com/newvegas/mods/100093" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 bg-wasteland-400 hover:bg-wasteland-300 text-obsidian rounded-xl font-bold text-sm transition-colors">
+                                    <i data-feather="download" class="w-4 h-4"></i>
+                                    <span>Nexus Mods</span>
+                                </a>
+                                <a href="https://youtu.be/6_8GXlrbvDI" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 bg-white/5 hover:bg-white/10 border border-white/10 text-gray-200 rounded-xl font-semibold text-sm transition-colors">
+                                    <i data-feather="play" class="w-4 h-4 text-sparkle-300"></i>
+                                    <span>1.3.0 Video</span>
+                                </a>
+                                <a href="https://board.kim2091.art/b/QmZNjgY6eDgbHSzLX/new-vegas-rtx" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 bg-white/5 hover:bg-white/10 border border-white/10 text-gray-200 rounded-xl font-semibold text-sm transition-colors">
+                                    <i data-feather="trello" class="w-4 h-4 text-gray-400"></i>
+                                    <span>Roadmap</span>
+                                </a>
+                                <a href="https://github.com/Kim2091/New-Vegas-RTX" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-3.5 py-2.5 bg-white/5 hover:bg-white/10 border border-white/10 text-gray-300 rounded-xl font-semibold text-sm transition-colors" title="New Vegas RTX on GitHub">
+                                    <i data-feather="github" class="w-4 h-4"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Fallout 4 RTX Card -->
+                    <article class="surface-card rounded-3xl overflow-hidden flex flex-col">
+                        <button type="button" class="relative block w-full overflow-hidden group text-left cursor-zoom-in" data-gallery="featured-fo4" data-full="resources/gallery/fo4-prydwen.webp" data-caption="Fallout 4 RTX (WIP): The Prydwen hovering over Boston Harbor">
+                            <img src="resources/gallery/fo4-prydwen.webp" alt="The Prydwen over Boston Harbor in Fallout 4 RTX" class="w-full aspect-video object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-obsidian/80 via-transparent to-transparent"></div>
+                            <span class="absolute top-4 left-4 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-obsidian/80 backdrop-blur-md border border-sparkle-300/40 text-sparkle-200 text-xs font-mono-code font-semibold">
+                                <span class="w-2 h-2 rounded-full bg-sparkle-300"></span>
+                                IN DEVELOPMENT &middot; EARLY ACCESS
+                            </span>
+                        </button>
+                        <div class="p-7 sm:p-8 flex-1 flex flex-col">
+                            <div class="flex items-center justify-between gap-3 mb-3">
+                                <h3 class="text-2xl sm:text-3xl font-bold text-white">Fallout 4 RTX</h3>
+                                <span class="text-xs font-mono-code text-sparkle-200 bg-sparkle-400/10 border border-sparkle-300/25 px-2.5 py-1 rounded-md">Fallout 4</span>
+                            </div>
+                            <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-5">
+                                Brings full path-traced global illumination, physically-based materials, and Numos volumetric clouds to the Commonwealth.
+                                Powered by a custom F4SE bridge (<code class="font-mono-code text-xs text-sparkle-200">FO4-Remix</code>) streaming Fallout 4's geometry, textures, and lights directly into Remix Plus.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-7">
+                                <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs text-gray-300">FO4-Remix F4SE Bridge</span>
+                                <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs text-gray-300">Numos Volumetric Clouds</span>
+                                <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs text-gray-300">Full-Scene GI</span>
+                                <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-xs text-gray-300">Active WIP</span>
+                            </div>
+                            <div class="mt-auto flex flex-wrap gap-2.5">
+                                <a href="https://www.patreon.com/c/sparkles1/membership" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 bg-sparkle-300 hover:bg-sparkle-200 text-obsidian rounded-xl font-bold text-sm transition-colors">
+                                    <span>Patreon Early Access</span>
+                                    <i data-feather="arrow-up-right" class="w-4 h-4"></i>
+                                </a>
+                                <a href="https://ko-fi.com/kim20913944" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 bg-white/5 hover:bg-white/10 border border-white/10 text-gray-200 rounded-xl font-semibold text-sm transition-colors">
+                                    <span>Ko-fi Early Access</span>
+                                </a>
+                                <a href="https://discord.gg/X6HHRGFCex" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 bg-white/5 hover:bg-white/10 border border-white/10 text-gray-200 rounded-xl font-semibold text-sm transition-colors">
+                                    <span>Discord</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Engine Foundation: Remix Plus & Numos -->
+                <div id="remix-plus" class="mt-10 surface-card rounded-3xl p-7 sm:p-9 lg:p-10 scroll-mt-24">
+                    <div class="grid lg:grid-cols-[1.35fr_1fr] gap-8 items-center">
+                        <div>
+                            <p class="text-xs font-mono-code uppercase tracking-widest text-vapor-300 mb-2">Engine Foundation</p>
+                            <h3 class="text-2xl sm:text-3xl font-bold text-white mb-3">
+                                Remix Plus &amp; the <span class="text-sparkle-300">Numos</span> Atmosphere Engine
+                            </h3>
+                            <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-4">
+                                I lead development of <strong class="text-white">Remix Plus</strong>, a community-maintained fork of NVIDIA's <code class="font-mono-code text-xs text-vapor-300">dxvk-remix</code>.
+                                It extends the Remix SDK with new rendering APIs, tonemappers, and <strong class="text-white">Numos</strong>: a physically-based sky scattering system with volumetric clouds and a procedural night sky.
+                            </p>
+                            <p class="text-gray-400 text-sm leading-relaxed">
+                                Alongside New Vegas RTX and Fallout 4 RTX, Remix Plus powers community remasters like BetaRT and Prototype Remix, supported by my <strong class="text-gray-200">Remix Wrappers</strong> and <strong class="text-gray-200">Dolphin RTX</strong> work.
+                            </p>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="grid grid-cols-2 gap-3">
+                                <div class="p-4 rounded-2xl bg-obsidian/70 border border-white/10">
+                                    <p class="text-xs font-mono-code text-vapor-300 uppercase mb-1">Atmosphere</p>
+                                    <p class="text-sm font-semibold text-white">Volumetric Clouds &amp; Sky Scattering</p>
+                                </div>
+                                <div class="p-4 rounded-2xl bg-obsidian/70 border border-white/10">
+                                    <p class="text-xs font-mono-code text-sparkle-300 uppercase mb-1">Compatibility</p>
+                                    <p class="text-sm font-semibold text-white">Custom Bridges &amp; Remix Wrappers</p>
                                 </div>
                             </div>
-                            <!-- Orbiting accents -->
-                            <div class="absolute top-6 -right-2 w-4 h-4 bg-primary-400 rounded-full blur-[1px] animate-pulse-slow"></div>
-                            <div class="absolute bottom-10 -left-3 w-3 h-3 bg-secondary-400 rounded-full blur-[1px] animate-pulse-slow"></div>
+                            <div class="flex flex-wrap gap-2.5 pt-1">
+                                <a href="https://github.com/RemixProjGroup/dxvk-remix" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 bg-vapor-400/15 hover:bg-vapor-400/25 border border-vapor-400/35 text-vapor-300 rounded-xl font-semibold text-sm transition-colors">
+                                    <i data-feather="github" class="w-4 h-4"></i>
+                                    <span>Remix Plus GitHub</span>
+                                </a>
+                                <a href="https://github.com/Kim2091/Remix-Wrappers" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 bg-white/5 hover:bg-white/10 border border-white/10 text-gray-200 rounded-xl font-semibold text-sm transition-colors">
+                                    <i data-feather="layers" class="w-4 h-4 text-gray-400"></i>
+                                    <span>Remix Wrappers</span>
+                                </a>
+                            </div>
                         </div>
                     </div>
                 </div>
-
-                <!-- Tech strip -->
-                <div class="mt-16 lg:mt-20 flex flex-wrap justify-center gap-3">
-                    <span class="px-4 py-2 bg-gray-800/70 border border-gray-700 rounded-full text-gray-400 text-sm">PyTorch</span>
-                    <span class="px-4 py-2 bg-gray-800/70 border border-gray-700 rounded-full text-gray-400 text-sm">TensorRT</span>
-                    <span class="px-4 py-2 bg-gray-800/70 border border-gray-700 rounded-full text-gray-400 text-sm">ONNX</span>
-                    <span class="px-4 py-2 bg-gray-800/70 border border-gray-700 rounded-full text-gray-400 text-sm">VapourSynth</span>
-                    <span class="px-4 py-2 bg-gray-800/70 border border-gray-700 rounded-full text-gray-400 text-sm">C++</span>
-                    <span class="px-4 py-2 bg-gray-800/70 border border-gray-700 rounded-full text-gray-400 text-sm">TypeScript</span>
-                    <span class="px-4 py-2 bg-gray-800/70 border border-gray-700 rounded-full text-gray-400 text-sm">Python</span>
-                </div>
-            </div>
-
-            <!-- Scroll Indicator -->
-            <div class="absolute bottom-6 left-1/2 -translate-x-1/2 animate-bounce">
-                <i data-feather="chevron-down" class="w-6 h-6 text-gray-500"></i>
             </div>
         </section>
 
-        <!-- About Section -->
-        <section id="about" class="py-20 lg:py-32 bg-gray-800/50 reveal">
+        <!-- Section 2: Filterable Visual Gallery -->
+        <section id="gallery" class="py-20 lg:py-28 bg-surface/40 border-y border-white/5 reveal">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-                    <!-- What I do -->
-                    <div class="order-2 lg:order-1 space-y-4">
-                        <div class="flex items-start gap-4 p-5 bg-gray-900 border border-gray-700 rounded-2xl hover:border-primary-500/50 transition-colors">
-                            <div class="p-3 bg-primary-500/10 rounded-xl shrink-0"><i data-feather="cpu" class="w-6 h-6 text-primary-400"></i></div>
-                            <div>
-                                <h3 class="font-bold text-gray-100 mb-1">AI Upscaling & Restoration Models</h3>
-                                <p class="text-gray-400 text-sm">UltraSharpV2, AnimeSharpV4, and many more — trained on custom, ethically sourced datasets.</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-4 p-5 bg-gray-900 border border-gray-700 rounded-2xl hover:border-secondary-500/50 transition-colors">
-                            <div class="p-3 bg-secondary-500/10 rounded-xl shrink-0"><i data-feather="sun" class="w-6 h-6 text-secondary-400"></i></div>
-                            <div>
-                                <h3 class="font-bold text-gray-100 mb-1">Remix Plus Development</h3>
-                                <p class="text-gray-400 text-sm">Lead developer of Remix Plus, a community fork of NVIDIA's RTX Remix, and creator of Numos — a physically-based atmosphere system with volumetric clouds and a procedural night sky.</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-4 p-5 bg-gray-900 border border-gray-700 rounded-2xl hover:border-purple-500/50 transition-colors">
-                            <div class="p-3 bg-purple-500/10 rounded-xl shrink-0"><i data-feather="film" class="w-6 h-6 text-purple-400"></i></div>
-                            <div>
-                                <h3 class="font-bold text-gray-100 mb-1">Video Tooling</h3>
-                                <p class="text-gray-400 text-sm">VapourKit, a friendly GUI for AI video processing, and TFDAT, a custom fast video super-resolution architecture.</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-4 p-5 bg-gray-900 border border-gray-700 rounded-2xl hover:border-orange-500/50 transition-colors">
-                            <div class="p-3 bg-orange-500/10 rounded-xl shrink-0"><i data-feather="database" class="w-6 h-6 text-orange-400"></i></div>
-                            <div>
-                                <h3 class="font-bold text-gray-100 mb-1">Dataset Tooling</h3>
-                                <p class="text-gray-400 text-sm">Scripts and templates for preparing, filtering, and processing training datasets.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Text + stats -->
-                    <div class="order-1 lg:order-2">
-                        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
-                            About <span class="text-primary-400">Me</span>
-                        </h2>
-                        <p class="text-gray-400 text-lg leading-relaxed mb-6">
-                            I'm sparkles ✨ — I train <strong class="text-gray-200">image and video super-resolution models</strong>
-                            and work on <strong class="text-gray-200">Remix Plus</strong>, my community fork of NVIDIA's RTX Remix.
-                            Everything I release is trained on custom, ethically sourced datasets. No scraping, no stolen art.
-                        </p>
-                        <p class="text-gray-400 text-lg leading-relaxed mb-10">
-                            My models power upscaling workflows in tools across the community, and my work on
-                            Remix Plus brings path-traced skies, clouds, and new rendering features to classic games.
-                        </p>
-
-                        <div class="grid grid-cols-2 gap-6">
-                            <div>
-                                <p class="text-3xl sm:text-4xl font-bold text-primary-400 mb-1">1M+</p>
-                                <p class="text-gray-500 text-sm">Model<br>Downloads</p>
-                            </div>
-                            <div>
-                                <p class="text-3xl sm:text-4xl font-bold text-secondary-400 mb-1">60+</p>
-                                <p class="text-gray-500 text-sm">Public<br>Repos</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Gallery Section -->
-        <section id="gallery" class="py-20 lg:py-32 bg-gray-900 reveal">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center mb-16">
-                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
-                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-400 to-secondary-400">Gallery</span>
-                    </h2>
-                    <p class="text-gray-400 text-lg max-w-2xl mx-auto">
-                        Screenshots and samples from my projects. Click any image to view it full size.
-                    </p>
-                </div>
-
-                <!-- Remix Plus / Numos -->
-                <div class="mb-20">
-                    <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-8">
-                        <div>
-                            <h3 class="text-2xl sm:text-3xl font-bold mb-2">Remix Plus <span class="text-gray-500 font-normal">/</span> <span class="text-secondary-400">Numos</span></h3>
-                            <p class="text-gray-400 max-w-3xl">
-                                Remix Plus is a community-maintained fork of NVIDIA's dxvk-remix that I lead.
-                                It extends the Remix SDK and adds new rendering features — including <strong class="text-gray-200">Numos</strong>,
-                                my custom atmosphere system with physically-based sky scattering, volumetric clouds, and a procedural night sky.
-                            </p>
-                        </div>
-                        <a href="https://github.com/RemixProjGroup/dxvk-remix" target="_blank" rel="noopener" class="shrink-0 inline-flex items-center gap-2 text-secondary-400 hover:text-secondary-300 font-semibold text-sm">
-                            <i data-feather="github" class="w-4 h-4"></i> View on GitHub
-                        </a>
-                    </div>
-                    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                        <button class="gallery-item group" data-gallery="remix" data-full="resources/gallery/numos1.webp" data-caption="Numos volumetric clouds over the Mojave — Fallout: New Vegas">
-                            <img src="resources/gallery/numos1.webp" alt="Numos volumetric clouds over the Mojave in Fallout: New Vegas" loading="lazy" class="w-full aspect-video object-cover">
-                            <span class="gallery-caption">Numos clouds — Fallout: New Vegas</span>
-                        </button>
-                        <button class="gallery-item group" data-gallery="remix" data-full="resources/gallery/numos2.webp" data-caption="Sunset sky scattering on the horizon — Fallout 4">
-                            <img src="resources/gallery/numos2.webp" alt="Numos sunset sky scattering in Fallout 4" loading="lazy" class="w-full aspect-video object-cover">
-                            <span class="gallery-caption">Sunset scattering — Fallout 4</span>
-                        </button>
-                        <button class="gallery-item group" data-gallery="remix" data-full="resources/gallery/numos3.webp" data-caption="Numos cloud controls in the RTX Remix developer menu — Fallout 4">
-                            <img src="resources/gallery/numos3.webp" alt="Numos cloud settings in the RTX Remix developer menu" loading="lazy" class="w-full aspect-video object-cover">
-                            <span class="gallery-caption">Numos controls in the Remix dev menu</span>
-                        </button>
-                        <button class="gallery-item group" data-gallery="remix" data-full="resources/gallery/numos4.webp" data-caption="Stormy red Numos skies over a path-traced town">
-                            <img src="resources/gallery/numos4.webp" alt="Stormy red Numos skies over a path-traced town" loading="lazy" class="w-full aspect-video object-cover">
-                            <span class="gallery-caption">Stormy Numos skies</span>
-                        </button>
-                        <button class="gallery-item group" data-gallery="remix" data-full="resources/gallery/numos5.webp" data-caption="Overcast skies above Goodsprings — Fallout: New Vegas">
-                            <img src="resources/gallery/numos5.webp" alt="Overcast Numos skies above Goodsprings in Fallout: New Vegas" loading="lazy" class="w-full aspect-video object-cover">
-                            <span class="gallery-caption">Overcast skies — Fallout: New Vegas</span>
-                        </button>
-                        <button class="gallery-item group" data-gallery="remix" data-full="resources/gallery/remixplus1.webp" data-caption="Roblox with bounce lighting from Numos's sun — project by Clouds">
-                            <img src="resources/gallery/remixplus1.webp" alt="Roblox scene lit by bounce lighting from Numos's sun, project by Clouds" loading="lazy" class="w-full aspect-video object-cover">
-                            <span class="gallery-caption">Roblox — Numos sun bounce lighting (by Clouds)</span>
-                        </button>
-                        <button class="gallery-item group" data-gallery="remix" data-full="resources/gallery/remixplus2.webp" data-caption="Prototype Remix by bolven08 — path-traced city overlook">
-                            <img src="resources/gallery/remixplus2.webp" alt="Prototype Remix by bolven08, path-traced city overlook" loading="lazy" class="w-full aspect-video object-cover">
-                            <span class="gallery-caption">Prototype Remix (by bolven08)</span>
-                        </button>
-                        <button class="gallery-item group" data-gallery="remix" data-full="resources/gallery/betart1.webp" data-caption="BetaRT by sambow23 — path-traced Minecraft Beta under Numos skies">
-                            <img src="resources/gallery/betart1.webp" alt="BetaRT by sambow23, path-traced Minecraft Beta hillside under Numos skies" loading="lazy" class="w-full aspect-video object-cover">
-                            <span class="gallery-caption">BetaRT — Minecraft Beta, path-traced (by sambow23)</span>
-                        </button>
-                        <button class="gallery-item group" data-gallery="remix" data-full="resources/gallery/betart2.webp" data-caption="BetaRT by sambow23 — cave lit by path-traced global illumination">
-                            <img src="resources/gallery/betart2.webp" alt="BetaRT by sambow23, Minecraft cave lit by path-traced global illumination" loading="lazy" class="w-full aspect-video object-cover">
-                            <span class="gallery-caption">BetaRT — cave global illumination (by sambow23)</span>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- VapourKit -->
-                <div class="mb-20">
-                    <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-8">
-                        <div>
-                            <h3 class="text-2xl sm:text-3xl font-bold mb-2 text-cyan-400">VapourKit</h3>
-                            <p class="text-gray-400 max-w-3xl">
-                                A free, open-source frontend for VapourSynth focused on video upscaling.
-                                TensorRT and DirectML backends, with a clean UI that makes AI video processing approachable.
-                            </p>
-                        </div>
-                        <div class="shrink-0 flex items-center gap-6">
-                            <a href="https://www.vapourkit.app/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-cyan-400 hover:text-cyan-300 font-semibold text-sm">
-                                <i data-feather="globe" class="w-4 h-4"></i> vapourkit.app
-                            </a>
-                            <a href="https://github.com/Kim2091/vapourkit" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-cyan-400 hover:text-cyan-300 font-semibold text-sm">
-                                <i data-feather="github" class="w-4 h-4"></i> View on GitHub
-                            </a>
-                        </div>
-                    </div>
-                    <div class="grid sm:grid-cols-2 gap-4">
-                        <button class="gallery-item group sm:col-span-2 lg:col-span-1" data-gallery="vapourkit" data-full="resources/vapourkit.webp" data-caption="VapourKit — video upscaling interface">
-                            <img src="resources/vapourkit.webp" alt="VapourKit video upscaling interface" loading="lazy" class="w-full aspect-video object-cover">
-                            <span class="gallery-caption">VapourKit interface</span>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Upscaling Models -->
-                <div>
-                    <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-8">
-                        <div>
-                            <h3 class="text-2xl sm:text-3xl font-bold mb-2 text-primary-400">Upscaling Models</h3>
-                            <p class="text-gray-400 max-w-3xl">
-                                Samples from my most popular models: UltraSharpV2 for photography, AnimeSharpV4 for anime
-                                and illustrations, and TFDAT — my custom video super-resolution architecture.
-                            </p>
-                        </div>
-                        <a href="https://github.com/Kim2091/Kim2091-Models" target="_blank" rel="noopener" class="shrink-0 inline-flex items-center gap-2 text-primary-400 hover:text-primary-300 font-semibold text-sm">
-                            <i data-feather="github" class="w-4 h-4"></i> All models
-                        </a>
-                    </div>
-                    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                        <button class="gallery-item group" data-gallery="models" data-full="resources/UltraSharpV2 Sample.png" data-caption="UltraSharpV2 — 4x upscaling for real-world photography">
-                            <img src="resources/UltraSharpV2 Sample.png" alt="UltraSharpV2 4x photo upscaling sample" loading="lazy" class="w-full aspect-video object-cover">
-                            <span class="gallery-caption">UltraSharpV2 · 4x photo upscaling</span>
-                        </button>
-                        <button class="gallery-item group" data-gallery="models" data-full="resources/AnimeSharpV4 Sample.png" data-caption="AnimeSharpV4 — faithful 2x upscaling for anime and illustrations">
-                            <img src="resources/AnimeSharpV4 Sample.png" alt="AnimeSharpV4 2x anime upscaling sample" loading="lazy" class="w-full aspect-video object-cover">
-                            <span class="gallery-caption">AnimeSharpV4 · 2x anime upscaling</span>
-                        </button>
-                        <div class="gallery-item group cursor-default">
-                            <video autoplay loop muted playsinline preload="metadata" class="w-full aspect-video object-cover">
-                                <source src="resources/TFDAT%20Sample.mp4" type="video/mp4">
-                            </video>
-                            <span class="gallery-caption">TFDAT · video super resolution</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects" class="py-20 lg:py-32 bg-gray-800/50 reveal">
-            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
                     <div>
-                        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold">Open Source Projects</h2>
-                        <p class="text-gray-400 text-lg mt-3">Everything I build is free and open source.</p>
+                        <p class="text-xs font-mono-code uppercase tracking-widest text-sparkle-300 mb-2">Screenshots &amp; Samples</p>
+                        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">Gallery</h2>
+                        <p class="text-gray-400 text-sm sm:text-base mt-2">
+                            HUD-free captures from Fallout 4 RTX, New Vegas RTX, Remix Plus projects, and AI models. Click any image to zoom.
+                        </p>
                     </div>
-                    <a href="https://github.com/Kim2091" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-primary-400 transition-colors shrink-0">
-                        <i data-feather="github" class="w-4 h-4"></i>
-                        All 60+ repos
-                        <i data-feather="arrow-up-right" class="w-4 h-4"></i>
-                    </a>
+                    <!-- Filter Tabs -->
+                    <div class="flex flex-wrap lg:flex-nowrap gap-2 shrink-0" role="tablist" aria-label="Gallery categories">
+                        <button type="button" class="gallery-tab is-active" role="tab" aria-selected="true" data-tab-target="fo4">Fallout 4 RTX</button>
+                        <button type="button" class="gallery-tab" role="tab" aria-selected="false" data-tab-target="fnv">New Vegas RTX</button>
+                        <button type="button" class="gallery-tab" role="tab" aria-selected="false" data-tab-target="community">Remix Plus</button>
+                        <button type="button" class="gallery-tab" role="tab" aria-selected="false" data-tab-target="ai">AI &amp; VapourKit</button>
+                    </div>
                 </div>
 
-                <div class="border-y border-gray-700/80 divide-y divide-gray-700/80">
-                    <a href="https://github.com/RemixProjGroup/dxvk-remix" target="_blank" rel="noopener" class="group grid md:grid-cols-[15rem_1fr_auto] items-center gap-x-8 gap-y-2 py-6 px-2 sm:px-4 hover:bg-gray-900/50 transition-colors">
-                        <div>
-                            <h3 class="text-lg font-bold text-gray-100 group-hover:text-primary-400 transition-colors">Remix Plus</h3>
-                            <p class="text-[11px] uppercase tracking-widest text-secondary-400 mt-1">Lead Developer</p>
-                        </div>
-                        <p class="text-gray-400 text-sm leading-relaxed">Community fork of NVIDIA's dxvk-remix — extended SDK APIs, new tonemappers, and the Numos atmosphere system.</p>
-                        <div class="flex items-center gap-5 text-sm text-gray-500 md:justify-end">
-                            <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-[#f34b7d]"></span>C++</span>
-                            <span class="flex items-center gap-1.5"><i data-feather="star" class="w-4 h-4"></i> <span data-repo="RemixProjGroup/dxvk-remix">11</span></span>
-                            <i data-feather="arrow-up-right" class="w-4 h-4 text-gray-600 group-hover:text-primary-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
-                        </div>
-                    </a>
+                <!-- Tab 1: Fallout 4 RTX -->
+                <div class="gallery-panel is-active sm:grid-cols-2 lg:grid-cols-3 gap-4" data-tab-panel="fo4" role="tabpanel">
+                    <button type="button" class="gallery-item group" data-gallery="fo4" data-full="resources/gallery/fo4-power-armor.webp" data-caption="Fallout 4 RTX: Red Power Armor in Sanctuary Hills with path-traced bounce lighting">
+                        <img src="resources/gallery/fo4-power-armor.webp" alt="Red Power Armor at Sanctuary Hills in Fallout 4 RTX" loading="lazy" class="w-full aspect-video object-cover">
+                        <span class="gallery-caption">Sanctuary Hills &middot; Red Power Armor</span>
+                    </button>
+                    <button type="button" class="gallery-item group" data-gallery="fo4" data-full="resources/gallery/fo4-prydwen.webp" data-caption="Fallout 4 RTX: The Prydwen hovering over Boston Harbor under Numos volumetric clouds">
+                        <img src="resources/gallery/fo4-prydwen.webp" alt="The Prydwen hovering over Boston Harbor in Fallout 4 RTX" loading="lazy" class="w-full aspect-video object-cover">
+                        <span class="gallery-caption">Boston Harbor &middot; The Prydwen</span>
+                    </button>
+                    <button type="button" class="gallery-item group" data-gallery="fo4" data-full="resources/gallery/fo4-memory-den.webp" data-caption="Fallout 4 RTX: Goodneighbor Memory Den marquee and warm red bounce lighting">
+                        <img src="resources/gallery/fo4-memory-den.webp" alt="Goodneighbor Memory Den in Fallout 4 RTX" loading="lazy" class="w-full aspect-video object-cover">
+                        <span class="gallery-caption">Goodneighbor &middot; Memory Den</span>
+                    </button>
+                    <button type="button" class="gallery-item group" data-gallery="fo4" data-full="resources/gallery/fo4-boston-skyline.webp" data-caption="Fallout 4 RTX: Downtown Boston skyline beneath Numos volumetric clouds">
+                        <img src="resources/gallery/fo4-boston-skyline.webp" alt="Downtown Boston skyline in Fallout 4 RTX" loading="lazy" class="w-full aspect-video object-cover">
+                        <span class="gallery-caption">Boston Skyline &middot; Numos Clouds</span>
+                    </button>
+                    <button type="button" class="gallery-item group" data-gallery="fo4" data-full="resources/gallery/fo4-airport-sunbeams.webp" data-caption="Fallout 4 RTX: Sunbeams and indirect bounce lighting through the Boston Airport walkway">
+                        <img src="resources/gallery/fo4-airport-sunbeams.webp" alt="Boston Airport sunlit walkway in Fallout 4 RTX" loading="lazy" class="w-full aspect-video object-cover">
+                        <span class="gallery-caption">Boston Airport &middot; Sunbeams &amp; GI</span>
+                    </button>
+                    <button type="button" class="gallery-item group" data-gallery="fo4" data-full="resources/gallery/fo4-sanctuary-interior.webp" data-caption="Fallout 4 RTX: Natural window and doorway bounce lighting inside a Sanctuary Hills house">
+                        <img src="resources/gallery/fo4-sanctuary-interior.webp" alt="Sanctuary Hills interior bounce lighting in Fallout 4 RTX" loading="lazy" class="w-full aspect-video object-cover">
+                        <span class="gallery-caption">Sanctuary Interior &middot; Global Illumination</span>
+                    </button>
+                </div>
 
-                    <a href="https://github.com/Kim2091/vapourkit" target="_blank" rel="noopener" class="group grid md:grid-cols-[15rem_1fr_auto] items-center gap-x-8 gap-y-2 py-6 px-2 sm:px-4 hover:bg-gray-900/50 transition-colors">
-                        <div>
-                            <h3 class="text-lg font-bold text-gray-100 group-hover:text-primary-400 transition-colors">VapourKit</h3>
-                            <p class="text-[11px] uppercase tracking-widest text-gray-500 mt-1">Creator</p>
-                        </div>
-                        <p class="text-gray-400 text-sm leading-relaxed">A frontend for VapourSynth focused on video upscaling, with TensorRT and DirectML backends. Available at vapourkit.app.</p>
-                        <div class="flex items-center gap-5 text-sm text-gray-500 md:justify-end">
-                            <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-[#3178c6]"></span>TypeScript</span>
-                            <span class="flex items-center gap-1.5"><i data-feather="star" class="w-4 h-4"></i> <span data-repo="Kim2091/vapourkit">59</span></span>
-                            <i data-feather="arrow-up-right" class="w-4 h-4 text-gray-600 group-hover:text-primary-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
-                        </div>
-                    </a>
+                <!-- Tab 2: New Vegas RTX -->
+                <div class="gallery-panel sm:grid-cols-2 lg:grid-cols-3 gap-4" data-tab-panel="fnv" role="tabpanel" hidden>
+                    <button type="button" class="gallery-item group" data-gallery="fnv" data-full="resources/gallery/fnv-strip-dusk.webp" data-caption="New Vegas RTX 1.3.0: The Strip at dusk with neon glow and Numos sky scattering">
+                        <img src="resources/gallery/fnv-strip-dusk.webp" alt="New Vegas Strip at dusk in New Vegas RTX" loading="lazy" class="w-full aspect-video object-cover">
+                        <span class="gallery-caption">The Strip &middot; Dusk Lighting</span>
+                    </button>
+                    <button type="button" class="gallery-item group" data-gallery="fnv" data-full="resources/gallery/fnv-jacobstown.webp" data-caption="New Vegas RTX 1.3.0: Snowy mountain daylight and crisp shadows in Jacobstown">
+                        <img src="resources/gallery/fnv-jacobstown.webp" alt="Jacobstown in New Vegas RTX" loading="lazy" class="w-full aspect-video object-cover">
+                        <span class="gallery-caption">Jacobstown &middot; Mountain Daylight</span>
+                    </button>
+                    <button type="button" class="gallery-item group" data-gallery="fnv" data-full="resources/gallery/fnv-goodsprings.webp" data-caption="New Vegas RTX 1.3.0: Goodsprings General Store under Mojave sun">
+                        <img src="resources/gallery/fnv-goodsprings.webp" alt="Goodsprings General Store in New Vegas RTX" loading="lazy" class="w-full aspect-video object-cover">
+                        <span class="gallery-caption">Goodsprings &middot; General Store</span>
+                    </button>
+                    <button type="button" class="gallery-item group" data-gallery="fnv" data-full="resources/gallery/fnv-gomorrah.webp" data-caption="New Vegas RTX 1.3.0: Reworked warm interior lighting inside Gomorrah Casino">
+                        <img src="resources/gallery/fnv-gomorrah.webp" alt="Gomorrah Casino interior in New Vegas RTX" loading="lazy" class="w-full aspect-video object-cover">
+                        <span class="gallery-caption">Gomorrah &middot; Reworked Casino Interior</span>
+                    </button>
+                    <button type="button" class="gallery-item group" data-gallery="fnv" data-full="resources/gallery/fnv-primm.webp" data-caption="New Vegas RTX 1.3.0: Bison Steve Hotel and Primm in crisp desert lighting">
+                        <img src="resources/gallery/fnv-primm.webp" alt="Primm and Bison Steve Hotel in New Vegas RTX" loading="lazy" class="w-full aspect-video object-cover">
+                        <span class="gallery-caption">Primm &middot; Bison Steve Hotel</span>
+                    </button>
+                    <button type="button" class="gallery-item group" data-gallery="fnv" data-full="resources/gallery/fnv-hoover-dam.webp" data-caption="New Vegas RTX 1.3.0: Hoover Dam overlooking Lake Mead">
+                        <img src="resources/gallery/fnv-hoover-dam.webp" alt="Hoover Dam and Lake Mead in New Vegas RTX 1.3.0" loading="lazy" class="w-full aspect-video object-cover">
+                        <span class="gallery-caption">Hoover Dam &middot; Lake Mead</span>
+                    </button>
+                </div>
 
-                    <a href="https://github.com/Kim2091/FO4-Remix" target="_blank" rel="noopener" class="group grid md:grid-cols-[15rem_1fr_auto] items-center gap-x-8 gap-y-2 py-6 px-2 sm:px-4 hover:bg-gray-900/50 transition-colors">
-                        <div>
-                            <h3 class="text-lg font-bold text-gray-100 group-hover:text-primary-400 transition-colors">FO4 Remix</h3>
-                            <p class="text-[11px] uppercase tracking-widest text-gray-500 mt-1">Creator</p>
-                        </div>
-                        <p class="text-gray-400 text-sm leading-relaxed">An F4SE plugin that extracts Fallout 4's scene geometry, textures, and lights and submits them to the Remix API for path-traced rendering.</p>
-                        <div class="flex items-center gap-5 text-sm text-gray-500 md:justify-end">
-                            <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-[#f34b7d]"></span>C++</span>
-                            <span class="flex items-center gap-1.5"><i data-feather="star" class="w-4 h-4"></i> <span data-repo="Kim2091/FO4-Remix">0</span></span>
-                            <i data-feather="arrow-up-right" class="w-4 h-4 text-gray-600 group-hover:text-primary-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
-                        </div>
-                    </a>
+                <!-- Tab 3: Remix Plus Community -->
+                <div class="gallery-panel sm:grid-cols-2 gap-4" data-tab-panel="community" role="tabpanel" hidden>
+                    <button type="button" class="gallery-item group" data-gallery="community" data-full="resources/gallery/betart1.webp" data-caption="BetaRT by sambow23: path-traced Minecraft Beta under Numos skies">
+                        <img src="resources/gallery/betart1.webp" alt="BetaRT by sambow23, path-traced Minecraft Beta hillside under Numos skies" loading="lazy" class="w-full aspect-video object-cover">
+                        <span class="gallery-caption">BetaRT &middot; Minecraft Beta under Numos skies (by sambow23)</span>
+                    </button>
+                    <button type="button" class="gallery-item group" data-gallery="community" data-full="resources/gallery/betart2.webp" data-caption="BetaRT by sambow23: cave lit by path-traced global illumination">
+                        <img src="resources/gallery/betart2.webp" alt="BetaRT by sambow23, Minecraft cave lit by path-traced global illumination" loading="lazy" class="w-full aspect-video object-cover">
+                        <span class="gallery-caption">BetaRT &middot; Cave Global Illumination (by sambow23)</span>
+                    </button>
+                    <button type="button" class="gallery-item group" data-gallery="community" data-full="resources/gallery/remixplus2.webp" data-caption="Prototype Remix by bolven08: path-traced city overlook">
+                        <img src="resources/gallery/remixplus2.webp" alt="Prototype Remix by bolven08, path-traced city overlook" loading="lazy" class="w-full aspect-video object-cover">
+                        <span class="gallery-caption">Prototype Remix &middot; City Overlook (by bolven08)</span>
+                    </button>
+                    <button type="button" class="gallery-item group" data-gallery="community" data-full="resources/gallery/remixplus1.webp" data-caption="Roblox with bounce lighting from Numos's sun (project by Clouds)">
+                        <img src="resources/gallery/remixplus1.webp" alt="Roblox scene lit by bounce lighting from Numos's sun, project by Clouds" loading="lazy" class="w-full aspect-video object-cover">
+                        <span class="gallery-caption">Roblox &middot; Numos Sun Bounce Lighting (by Clouds)</span>
+                    </button>
+                </div>
 
-                    <a href="https://github.com/Kim2091/Remix-Wrappers" target="_blank" rel="noopener" class="group grid md:grid-cols-[15rem_1fr_auto] items-center gap-x-8 gap-y-2 py-6 px-2 sm:px-4 hover:bg-gray-900/50 transition-colors">
-                        <div>
-                            <h3 class="text-lg font-bold text-gray-100 group-hover:text-primary-400 transition-colors">Remix Wrappers</h3>
-                            <p class="text-[11px] uppercase tracking-widest text-gray-500 mt-1">Creator</p>
-                        </div>
-                        <p class="text-gray-400 text-sm leading-relaxed">Wrappers and proxies that make games more compatible with RTX Remix — Fallout: New Vegas, LOTR: Conquest, MGR: Revengeance, OutRun 2006, and more.</p>
-                        <div class="flex items-center gap-5 text-sm text-gray-500 md:justify-end">
-                            <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-[#f34b7d]"></span>C++</span>
-                            <span class="flex items-center gap-1.5"><i data-feather="star" class="w-4 h-4"></i> <span data-repo="Kim2091/Remix-Wrappers">3</span></span>
-                            <i data-feather="arrow-up-right" class="w-4 h-4 text-gray-600 group-hover:text-primary-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
-                        </div>
-                    </a>
-
-                    <a href="https://github.com/Kim2091/chaiNNer-Templates" target="_blank" rel="noopener" class="group grid md:grid-cols-[15rem_1fr_auto] items-center gap-x-8 gap-y-2 py-6 px-2 sm:px-4 hover:bg-gray-900/50 transition-colors">
-                        <div>
-                            <h3 class="text-lg font-bold text-gray-100 group-hover:text-primary-400 transition-colors">chaiNNer Templates</h3>
-                            <p class="text-[11px] uppercase tracking-widest text-gray-500 mt-1">Creator</p>
-                        </div>
-                        <p class="text-gray-400 text-sm leading-relaxed">Pre-made chains and templates for chaiNNer — PyTorch, NCNN, and ONNX included.</p>
-                        <div class="flex items-center gap-5 text-sm text-gray-500 md:justify-end">
-                            <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-gray-500"></span>Templates</span>
-                            <span class="flex items-center gap-1.5"><i data-feather="star" class="w-4 h-4"></i> <span data-repo="Kim2091/chaiNNer-Templates">213</span></span>
-                            <i data-feather="arrow-up-right" class="w-4 h-4 text-gray-600 group-hover:text-primary-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
-                        </div>
-                    </a>
-
-                    <a href="https://github.com/Kim2091/Kim2091-Models" target="_blank" rel="noopener" class="group grid md:grid-cols-[15rem_1fr_auto] items-center gap-x-8 gap-y-2 py-6 px-2 sm:px-4 hover:bg-gray-900/50 transition-colors">
-                        <div>
-                            <h3 class="text-lg font-bold text-gray-100 group-hover:text-primary-400 transition-colors">Kim2091 Models</h3>
-                            <p class="text-[11px] uppercase tracking-widest text-gray-500 mt-1">Creator</p>
-                        </div>
-                        <p class="text-gray-400 text-sm leading-relaxed">Every model I've trained over the years — AnimeSharp, UltraSharp, and many more.</p>
-                        <div class="flex items-center gap-5 text-sm text-gray-500 md:justify-end">
-                            <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-primary-500"></span>Models</span>
-                            <span class="flex items-center gap-1.5"><i data-feather="star" class="w-4 h-4"></i> <span data-repo="Kim2091/Kim2091-Models">74</span></span>
-                            <i data-feather="arrow-up-right" class="w-4 h-4 text-gray-600 group-hover:text-primary-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
-                        </div>
-                    </a>
-
-                    <a href="https://github.com/Kim2091/helpful-scripts" target="_blank" rel="noopener" class="group grid md:grid-cols-[15rem_1fr_auto] items-center gap-x-8 gap-y-2 py-6 px-2 sm:px-4 hover:bg-gray-900/50 transition-colors">
-                        <div>
-                            <h3 class="text-lg font-bold text-gray-100 group-hover:text-primary-400 transition-colors">Helpful Scripts</h3>
-                            <p class="text-[11px] uppercase tracking-widest text-gray-500 mt-1">Creator</p>
-                        </div>
-                        <p class="text-gray-400 text-sm leading-relaxed">Scripts for model training and dataset creation — preparation, filtering, and processing.</p>
-                        <div class="flex items-center gap-5 text-sm text-gray-500 md:justify-end">
-                            <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-[#3572A5]"></span>Python</span>
-                            <span class="flex items-center gap-1.5"><i data-feather="star" class="w-4 h-4"></i> <span data-repo="Kim2091/helpful-scripts">51</span></span>
-                            <i data-feather="arrow-up-right" class="w-4 h-4 text-gray-600 group-hover:text-primary-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
-                        </div>
-                    </a>
-
-                    <a href="https://github.com/Ekozmaster/Vibe-Reverse-Engineering" target="_blank" rel="noopener" class="group grid md:grid-cols-[15rem_1fr_auto] items-center gap-x-8 gap-y-2 py-6 px-2 sm:px-4 hover:bg-gray-900/50 transition-colors">
-                        <div>
-                            <h3 class="text-lg font-bold text-gray-100 group-hover:text-primary-400 transition-colors">Vibe Reverse Engineering</h3>
-                            <p class="text-[11px] uppercase tracking-widest text-gray-500 mt-1">Contributor</p>
-                        </div>
-                        <p class="text-gray-400 text-sm leading-relaxed">LLM-friendly tools for reverse engineering game binaries.</p>
-                        <div class="flex items-center gap-5 text-sm text-gray-500 md:justify-end">
-                            <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-[#f34b7d]"></span>C++</span>
-                            <span class="flex items-center gap-1.5"><i data-feather="star" class="w-4 h-4"></i> <span data-repo="Ekozmaster/Vibe-Reverse-Engineering">37</span></span>
-                            <i data-feather="arrow-up-right" class="w-4 h-4 text-gray-600 group-hover:text-primary-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
-                        </div>
-                    </a>
+                <!-- Tab 4: AI & VapourKit -->
+                <div class="gallery-panel sm:grid-cols-2 gap-4" data-tab-panel="ai" role="tabpanel" hidden>
+                    <button type="button" class="gallery-item group" data-gallery="ai" data-full="resources/vapourkit.webp" data-caption="VapourKit: clean desktop GUI for VapourSynth AI video upscaling">
+                        <img src="resources/vapourkit.webp" alt="VapourKit video upscaling interface" loading="lazy" class="w-full aspect-video object-cover">
+                        <span class="gallery-caption">VapourKit &middot; Video Upscaling Interface</span>
+                    </button>
+                    <button type="button" class="gallery-item group" data-gallery="ai" data-full="resources/UltraSharpV2 Sample.png" data-caption="UltraSharpV2: 4x upscaling for real-world photography">
+                        <img src="resources/UltraSharpV2 Sample.png" alt="UltraSharpV2 4x photo upscaling sample" loading="lazy" class="w-full aspect-video object-cover">
+                        <span class="gallery-caption">UltraSharpV2 &middot; 4x Photo Upscaling</span>
+                    </button>
+                    <button type="button" class="gallery-item group" data-gallery="ai" data-full="resources/AnimeSharpV4 Sample.png" data-caption="AnimeSharpV4: faithful 2x upscaling for anime and illustrations">
+                        <img src="resources/AnimeSharpV4 Sample.png" alt="AnimeSharpV4 2x anime upscaling sample" loading="lazy" class="w-full aspect-video object-cover">
+                        <span class="gallery-caption">AnimeSharpV4 &middot; 2x Anime Upscaling</span>
+                    </button>
+                    <div class="gallery-item group cursor-default">
+                        <video autoplay loop muted playsinline preload="metadata" class="w-full aspect-video object-cover">
+                            <source src="resources/TFDAT%20Sample.mp4" type="video/mp4">
+                        </video>
+                        <span class="gallery-caption">TFDAT &middot; Custom Video Super-Resolution</span>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- Community Section -->
-        <section id="community" class="py-20 lg:py-32 bg-gray-900 reveal">
+        <!-- Section 3: AI Upscaling, VapourKit & Open Source Directory -->
+        <section id="ai-tools" class="py-20 lg:py-28 reveal">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center mb-16">
-                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
-                        Hang Out in our <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-400 to-secondary-400">Discord Servers</span>
+                <div class="grid lg:grid-cols-[1.1fr_1.4fr] gap-10 lg:gap-14 items-start mb-16">
+                    <div>
+                        <p class="text-xs font-mono-code uppercase tracking-widest text-vapor-300 mb-2">Second Pillar</p>
+                        <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight mb-4">
+                            AI Upscaling &amp; Free Video Tools
+                        </h2>
+                        <p class="text-gray-300 text-base leading-relaxed mb-6">
+                            Alongside my path-traced game mods, I train open-source image and video super-resolution models and build tools that make high-quality restoration approachable.
+                            Every model I release is trained on custom, ethically sourced datasets: no scraping and no stolen art.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-6">
+                            <div class="p-4 rounded-2xl bg-surface border border-white/10">
+                                <p class="text-3xl font-bold text-sparkle-300">1M+</p>
+                                <p class="text-xs text-gray-400 mt-1">Model Downloads</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-surface border border-white/10">
+                                <p class="text-3xl font-bold text-vapor-300">60+</p>
+                                <p class="text-xs text-gray-400 mt-1">Public Repositories</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-gray-300 text-xs font-mono-code">C++</span>
+                            <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-gray-300 text-xs font-mono-code">Vulkan</span>
+                            <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-gray-300 text-xs font-mono-code">PyTorch</span>
+                            <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-gray-300 text-xs font-mono-code">TensorRT</span>
+                            <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-gray-300 text-xs font-mono-code">ONNX</span>
+                            <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-gray-300 text-xs font-mono-code">VapourSynth</span>
+                            <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-gray-300 text-xs font-mono-code">TypeScript</span>
+                            <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-gray-300 text-xs font-mono-code">Python</span>
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-5">
+                        <div class="surface-card rounded-2xl p-6 flex flex-col">
+                            <div class="w-11 h-11 rounded-xl bg-vapor-400/15 border border-vapor-400/30 flex items-center justify-center mb-4">
+                                <i data-feather="film" class="w-5 h-5 text-vapor-300"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-2">VapourKit</h3>
+                            <p class="text-gray-400 text-sm leading-relaxed mb-5">
+                                A free, open-source desktop frontend for VapourSynth focused on AI video upscaling, with fast TensorRT and DirectML backends.
+                            </p>
+                            <div class="mt-auto flex flex-wrap gap-3 text-sm font-semibold">
+                                <a href="https://www.vapourkit.app/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-vapor-300 hover:text-vapor-200">
+                                    <i data-feather="globe" class="w-4 h-4"></i> vapourkit.app
+                                </a>
+                                <a href="https://github.com/Kim2091/vapourkit" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-gray-300 hover:text-white">
+                                    <i data-feather="github" class="w-4 h-4"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="surface-card rounded-2xl p-6 flex flex-col">
+                            <div class="w-11 h-11 rounded-xl bg-sparkle-400/15 border border-sparkle-300/30 flex items-center justify-center mb-4">
+                                <i data-feather="cpu" class="w-5 h-5 text-sparkle-300"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-2">Upscaling Models</h3>
+                            <p class="text-gray-400 text-sm leading-relaxed mb-5">
+                                Creator of UltraSharpV2, AnimeSharpV4, and TFDAT (my fast video super-resolution architecture), plus chaiNNer templates and dataset tooling.
+                            </p>
+                            <div class="mt-auto flex flex-wrap gap-3 text-sm font-semibold">
+                                <a href="https://github.com/Kim2091/Kim2091-Models" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-sparkle-300 hover:text-sparkle-200">
+                                    <i data-feather="github" class="w-4 h-4"></i> All Models
+                                </a>
+                                <a href="https://huggingface.co/Kim2091" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-gray-300 hover:text-white">
+                                    <i data-feather="external-link" class="w-4 h-4"></i> Hugging Face
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Open Source Repository List (Game Mods First) -->
+                <div id="projects" class="pt-6 scroll-mt-24">
+                    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+                        <div>
+                            <h3 class="text-2xl sm:text-3xl font-bold text-white">Open Source Projects</h3>
+                            <p class="text-gray-400 text-sm sm:text-base mt-1">Game-modding engines, wrappers, video apps, and training tools.</p>
+                        </div>
+                        <a href="https://github.com/Kim2091" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-semibold text-sparkle-300 hover:text-sparkle-200 transition-colors shrink-0">
+                            <i data-feather="github" class="w-4 h-4"></i>
+                            <span>All 60+ repos</span>
+                            <i data-feather="arrow-up-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+
+                    <div class="border-y border-white/10 divide-y divide-white/10">
+                        <a href="https://github.com/Kim2091/New-Vegas-RTX" target="_blank" rel="noopener" class="group grid md:grid-cols-[15rem_1fr_auto] items-center gap-x-8 gap-y-2 py-5 px-3 hover:bg-white/[0.03] transition-colors">
+                            <div>
+                                <h4 class="text-base font-bold text-white group-hover:text-sparkle-300 transition-colors">New Vegas RTX</h4>
+                                <p class="text-[11px] font-mono-code uppercase tracking-widest text-wasteland-300 mt-1">Creator</p>
+                            </div>
+                            <p class="text-gray-400 text-sm leading-relaxed">Path-traced remaster mod and compatibility layer for Fallout: New Vegas, powered by Remix Plus and Numos.</p>
+                            <div class="flex items-center gap-5 text-sm text-gray-400 md:justify-end">
+                                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-[#f34b7d]"></span>C++</span>
+                                <span class="flex items-center gap-1.5"><i data-feather="star" class="w-4 h-4"></i> <span data-repo="Kim2091/New-Vegas-RTX">11</span></span>
+                                <i data-feather="arrow-up-right" class="w-4 h-4 text-gray-500 group-hover:text-sparkle-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
+                            </div>
+                        </a>
+
+                        <a href="https://github.com/RemixProjGroup/dxvk-remix" target="_blank" rel="noopener" class="group grid md:grid-cols-[15rem_1fr_auto] items-center gap-x-8 gap-y-2 py-5 px-3 hover:bg-white/[0.03] transition-colors">
+                            <div>
+                                <h4 class="text-base font-bold text-white group-hover:text-sparkle-300 transition-colors">Remix Plus</h4>
+                                <p class="text-[11px] font-mono-code uppercase tracking-widest text-vapor-300 mt-1">Lead Developer</p>
+                            </div>
+                            <p class="text-gray-400 text-sm leading-relaxed">Community fork of NVIDIA's dxvk-remix with extended SDK APIs, new tonemappers, and the Numos atmosphere system.</p>
+                            <div class="flex items-center gap-5 text-sm text-gray-400 md:justify-end">
+                                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-[#f34b7d]"></span>C++</span>
+                                <span class="flex items-center gap-1.5"><i data-feather="star" class="w-4 h-4"></i> <span data-repo="RemixProjGroup/dxvk-remix">37</span></span>
+                                <i data-feather="arrow-up-right" class="w-4 h-4 text-gray-500 group-hover:text-sparkle-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
+                            </div>
+                        </a>
+
+                        <a href="https://github.com/Kim2091/FO4-Remix" target="_blank" rel="noopener" class="group grid md:grid-cols-[15rem_1fr_auto] items-center gap-x-8 gap-y-2 py-5 px-3 hover:bg-white/[0.03] transition-colors">
+                            <div>
+                                <h4 class="text-base font-bold text-white group-hover:text-sparkle-300 transition-colors">FO4 Remix</h4>
+                                <p class="text-[11px] font-mono-code uppercase tracking-widest text-sparkle-300 mt-1">Creator</p>
+                            </div>
+                            <p class="text-gray-400 text-sm leading-relaxed">F4SE plugin that extracts Fallout 4's scene geometry, textures, and lights and submits them to the Remix API for path tracing.</p>
+                            <div class="flex items-center gap-5 text-sm text-gray-400 md:justify-end">
+                                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-[#f34b7d]"></span>C++</span>
+                                <span class="flex items-center gap-1.5"><i data-feather="star" class="w-4 h-4"></i> <span data-repo="Kim2091/FO4-Remix">4</span></span>
+                                <i data-feather="arrow-up-right" class="w-4 h-4 text-gray-500 group-hover:text-sparkle-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
+                            </div>
+                        </a>
+
+                        <a href="https://github.com/Kim2091/Remix-Wrappers" target="_blank" rel="noopener" class="group grid md:grid-cols-[15rem_1fr_auto] items-center gap-x-8 gap-y-2 py-5 px-3 hover:bg-white/[0.03] transition-colors">
+                            <div>
+                                <h4 class="text-base font-bold text-white group-hover:text-sparkle-300 transition-colors">Remix Wrappers</h4>
+                                <p class="text-[11px] font-mono-code uppercase tracking-widest text-gray-500 mt-1">Creator</p>
+                            </div>
+                            <p class="text-gray-400 text-sm leading-relaxed">Wrappers and proxies improving RTX Remix compatibility for Fallout: New Vegas, LOTR: Conquest, MGR: Revengeance, OutRun 2006, and more.</p>
+                            <div class="flex items-center gap-5 text-sm text-gray-400 md:justify-end">
+                                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-[#f34b7d]"></span>C++</span>
+                                <span class="flex items-center gap-1.5"><i data-feather="star" class="w-4 h-4"></i> <span data-repo="Kim2091/Remix-Wrappers">7</span></span>
+                                <i data-feather="arrow-up-right" class="w-4 h-4 text-gray-500 group-hover:text-sparkle-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
+                            </div>
+                        </a>
+
+                        <a href="https://github.com/Kim2091/vapourkit" target="_blank" rel="noopener" class="group grid md:grid-cols-[15rem_1fr_auto] items-center gap-x-8 gap-y-2 py-5 px-3 hover:bg-white/[0.03] transition-colors">
+                            <div>
+                                <h4 class="text-base font-bold text-white group-hover:text-sparkle-300 transition-colors">VapourKit</h4>
+                                <p class="text-[11px] font-mono-code uppercase tracking-widest text-gray-500 mt-1">Creator</p>
+                            </div>
+                            <p class="text-gray-400 text-sm leading-relaxed">Frontend for VapourSynth focused on video upscaling, with TensorRT and DirectML backends. Available at vapourkit.app.</p>
+                            <div class="flex items-center gap-5 text-sm text-gray-400 md:justify-end">
+                                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-[#3178c6]"></span>TypeScript</span>
+                                <span class="flex items-center gap-1.5"><i data-feather="star" class="w-4 h-4"></i> <span data-repo="Kim2091/vapourkit">104</span></span>
+                                <i data-feather="arrow-up-right" class="w-4 h-4 text-gray-500 group-hover:text-sparkle-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
+                            </div>
+                        </a>
+
+                        <a href="https://github.com/Kim2091/Kim2091-Models" target="_blank" rel="noopener" class="group grid md:grid-cols-[15rem_1fr_auto] items-center gap-x-8 gap-y-2 py-5 px-3 hover:bg-white/[0.03] transition-colors">
+                            <div>
+                                <h4 class="text-base font-bold text-white group-hover:text-sparkle-300 transition-colors">Kim2091 Models</h4>
+                                <p class="text-[11px] font-mono-code uppercase tracking-widest text-gray-500 mt-1">Creator</p>
+                            </div>
+                            <p class="text-gray-400 text-sm leading-relaxed">Full archive of ethically trained upscaling and restoration models: UltraSharpV2, AnimeSharpV4, TFDAT, and more.</p>
+                            <div class="flex items-center gap-5 text-sm text-gray-400 md:justify-end">
+                                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-sparkle-300"></span>Models</span>
+                                <span class="flex items-center gap-1.5"><i data-feather="star" class="w-4 h-4"></i> <span data-repo="Kim2091/Kim2091-Models">88</span></span>
+                                <i data-feather="arrow-up-right" class="w-4 h-4 text-gray-500 group-hover:text-sparkle-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
+                            </div>
+                        </a>
+
+                        <a href="https://github.com/Kim2091/chaiNNer-Templates" target="_blank" rel="noopener" class="group grid md:grid-cols-[15rem_1fr_auto] items-center gap-x-8 gap-y-2 py-5 px-3 hover:bg-white/[0.03] transition-colors">
+                            <div>
+                                <h4 class="text-base font-bold text-white group-hover:text-sparkle-300 transition-colors">chaiNNer Templates</h4>
+                                <p class="text-[11px] font-mono-code uppercase tracking-widest text-gray-500 mt-1">Creator</p>
+                            </div>
+                            <p class="text-gray-400 text-sm leading-relaxed">Pre-made chains and templates for chaiNNer covering PyTorch, NCNN, and ONNX workflows.</p>
+                            <div class="flex items-center gap-5 text-sm text-gray-400 md:justify-end">
+                                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-gray-400"></span>Templates</span>
+                                <span class="flex items-center gap-1.5"><i data-feather="star" class="w-4 h-4"></i> <span data-repo="Kim2091/chaiNNer-Templates">219</span></span>
+                                <i data-feather="arrow-up-right" class="w-4 h-4 text-gray-500 group-hover:text-sparkle-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
+                            </div>
+                        </a>
+
+                        <a href="https://github.com/Kim2091/helpful-scripts" target="_blank" rel="noopener" class="group grid md:grid-cols-[15rem_1fr_auto] items-center gap-x-8 gap-y-2 py-5 px-3 hover:bg-white/[0.03] transition-colors">
+                            <div>
+                                <h4 class="text-base font-bold text-white group-hover:text-sparkle-300 transition-colors">Helpful Scripts</h4>
+                                <p class="text-[11px] font-mono-code uppercase tracking-widest text-gray-500 mt-1">Creator</p>
+                            </div>
+                            <p class="text-gray-400 text-sm leading-relaxed">Scripts for model training and dataset creation: preparation, filtering, and processing.</p>
+                            <div class="flex items-center gap-5 text-sm text-gray-400 md:justify-end">
+                                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-[#3572A5]"></span>Python</span>
+                                <span class="flex items-center gap-1.5"><i data-feather="star" class="w-4 h-4"></i> <span data-repo="Kim2091/helpful-scripts">53</span></span>
+                                <i data-feather="arrow-up-right" class="w-4 h-4 text-gray-500 group-hover:text-sparkle-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
+                            </div>
+                        </a>
+
+                        <a href="https://github.com/Ekozmaster/Vibe-Reverse-Engineering" target="_blank" rel="noopener" class="group grid md:grid-cols-[15rem_1fr_auto] items-center gap-x-8 gap-y-2 py-5 px-3 hover:bg-white/[0.03] transition-colors">
+                            <div>
+                                <h4 class="text-base font-bold text-white group-hover:text-sparkle-300 transition-colors">Vibe Reverse Engineering</h4>
+                                <p class="text-[11px] font-mono-code uppercase tracking-widest text-gray-500 mt-1">Contributor</p>
+                            </div>
+                            <p class="text-gray-400 text-sm leading-relaxed">LLM-friendly tools for reverse engineering game binaries.</p>
+                            <div class="flex items-center gap-5 text-sm text-gray-400 md:justify-end">
+                                <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-[#f34b7d]"></span>C++</span>
+                                <span class="flex items-center gap-1.5"><i data-feather="star" class="w-4 h-4"></i> <span data-repo="Ekozmaster/Vibe-Reverse-Engineering">63</span></span>
+                                <i data-feather="arrow-up-right" class="w-4 h-4 text-gray-500 group-hover:text-sparkle-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Community -->
+        <section id="community" class="py-20 lg:py-28 bg-surface/40 border-y border-white/5 reveal">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-14">
+                    <p class="text-xs font-mono-code uppercase tracking-widest text-sparkle-300 mb-2">Join the Community</p>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight mb-3">
+                        Discord Servers
                     </h2>
-                    <p class="text-gray-400 text-lg max-w-2xl mx-auto">
-                        Get help with my mods, share results, or just chat about RTX, upscaling and restoration.
+                    <p class="text-gray-400 text-base sm:text-lg max-w-2xl mx-auto">
+                        Get install help for New Vegas RTX and Fallout 4 RTX, share screenshots, or chat about RTX Remix and upscaling.
                     </p>
                 </div>
 
-                <div class="flex flex-wrap gap-6 justify-center">
-                    <a href="https://discord.gg/X6HHRGFCex" target="_blank" rel="noopener" class="group bg-gray-800/50 rounded-2xl p-6 border border-gray-700 hover:border-indigo-500 transition-all duration-300 hover:-translate-y-2 w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(25%-1.125rem)] max-w-sm">
-                        <div class="w-16 h-16 bg-indigo-500/20 rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
-                            <svg class="w-8 h-8 text-indigo-400" fill="currentColor" viewBox="0 0 24 24"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+                <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                    <a href="https://discord.gg/X6HHRGFCex" target="_blank" rel="noopener" class="group surface-card rounded-2xl p-6 hover:-translate-y-1.5 transition-all">
+                        <div class="w-14 h-14 bg-sparkle-400/15 border border-sparkle-300/30 rounded-2xl flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+                            <svg class="w-7 h-7 text-sparkle-300" fill="currentColor" viewBox="0 0 24 24"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
                         </div>
-                        <h3 class="text-lg font-bold text-gray-100 mb-2">Sparkles' Haven ✨</h3>
-                        <p class="text-gray-400 text-sm mb-4">Central server for all of my gaming mods, like New Vegas RTX, Fallout 4 RTX, and Dolphin RTX.</p>
-                        <div class="flex items-center text-indigo-400 text-sm">
-                            <span class="flex items-center gap-2">
-                                <i data-feather="users" class="w-4 h-4"></i>
-                                <span data-discord-invite="X6HHRGFCex">300+ members</span>
-                            </span>
+                        <h3 class="text-lg font-bold text-white mb-2">Sparkles' Haven ✨</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4">Central server for all of my game mods: New Vegas RTX, Fallout 4 RTX, and Dolphin RTX.</p>
+                        <div class="flex items-center text-sparkle-300 text-sm font-medium">
+                            <i data-feather="users" class="w-4 h-4 mr-2"></i>
+                            <span data-discord-invite="X6HHRGFCex">630 members</span>
                         </div>
                     </a>
 
-                    <a href="https://discord.gg/c7J6gUhXMk" target="_blank" rel="noopener" class="group bg-gray-800/50 rounded-2xl p-6 border border-gray-700 hover:border-secondary-500 transition-all duration-300 hover:-translate-y-2 w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(25%-1.125rem)] max-w-sm">
-                        <div class="w-16 h-16 bg-secondary-500/20 rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
-                            <svg class="w-8 h-8 text-secondary-400" fill="currentColor" viewBox="0 0 24 24"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+                    <a href="https://discord.gg/c7J6gUhXMk" target="_blank" rel="noopener" class="group surface-card rounded-2xl p-6 hover:-translate-y-1.5 transition-all">
+                        <div class="w-14 h-14 bg-indigo-500/15 border border-indigo-400/30 rounded-2xl flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+                            <svg class="w-7 h-7 text-indigo-300" fill="currentColor" viewBox="0 0 24 24"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
                         </div>
-                        <h3 class="text-lg font-bold text-gray-100 mb-2">RTX Remix Showcase</h3>
-                        <p class="text-gray-400 text-sm mb-4">Community server for sharing and discussing RTX Remix mods and projects.</p>
-                        <div class="flex items-center text-secondary-400 text-sm">
-                            <span class="flex items-center gap-2">
-                                <i data-feather="users" class="w-4 h-4"></i>
-                                <span data-discord-invite="c7J6gUhXMk">14.8k members</span>
-                            </span>
+                        <h3 class="text-lg font-bold text-white mb-2">RTX Remix Showcase</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4">Community server for sharing and discussing RTX Remix mods, tools, and path-tracing projects.</p>
+                        <div class="flex items-center text-indigo-300 text-sm font-medium">
+                            <i data-feather="users" class="w-4 h-4 mr-2"></i>
+                            <span data-discord-invite="c7J6gUhXMk">15.1k members</span>
                         </div>
                     </a>
 
-                    <a href="https://discord.gg/nHcAmV6778" target="_blank" rel="noopener" class="group bg-gray-800/50 rounded-2xl p-6 border border-gray-700 hover:border-pink-500 transition-all duration-300 hover:-translate-y-2 w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(25%-1.125rem)] max-w-sm">
-                        <div class="w-16 h-16 bg-pink-500/20 rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
-                            <svg class="w-8 h-8 text-pink-400" fill="currentColor" viewBox="0 0 24 24"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+                    <a href="https://discord.gg/nHcAmV6778" target="_blank" rel="noopener" class="group surface-card rounded-2xl p-6 hover:-translate-y-1.5 transition-all">
+                        <div class="w-14 h-14 bg-vapor-400/15 border border-vapor-400/30 rounded-2xl flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+                            <svg class="w-7 h-7 text-vapor-300" fill="currentColor" viewBox="0 0 24 24"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
                         </div>
-                        <h3 class="text-lg font-bold text-gray-100 mb-2">VapourKit Discord Server</h3>
-                        <p class="text-gray-400 text-sm mb-4">Dedicated server for discussing VapourKit & its development.</p>
-                        <div class="flex items-center text-pink-400 text-sm">
-                            <span class="flex items-center gap-2">
-                                <i data-feather="users" class="w-4 h-4"></i>
-                                <span data-discord-invite="nHcAmV6778">142 members</span>
-                            </span>
+                        <h3 class="text-lg font-bold text-white mb-2">VapourKit Discord</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4">Dedicated server for VapourKit video upscaling support, workflows, and development.</p>
+                        <div class="flex items-center text-vapor-300 text-sm font-medium">
+                            <i data-feather="users" class="w-4 h-4 mr-2"></i>
+                            <span data-discord-invite="nHcAmV6778">151 members</span>
                         </div>
                     </a>
                 </div>
             </div>
         </section>
 
-        <!-- Support Section -->
-        <section id="support" class="py-20 lg:py-32 bg-gray-800/50 reveal">
+        <!-- Section 5: Support & Contact -->
+        <section id="support" class="py-20 lg:py-28 reveal">
             <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                <h2 class="text-3xl sm:text-4xl font-bold mb-6">
-                    Support <span class="text-primary-400">My Work</span>
+                <p class="text-xs font-mono-code uppercase tracking-widest text-sparkle-300 mb-2">Back the Work</p>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight mb-4">
+                    Support My Work
                 </h2>
-                <p class="text-gray-400 text-lg mb-10">
-                    Your support helps fund GPU time for training, research, and keeping
-                    models freely available. Every contribution helps!
+                <p class="text-gray-400 text-base sm:text-lg max-w-2xl mx-auto mb-10">
+                    Your support funds ongoing development on Fallout 4 RTX, New Vegas RTX, and Remix Plus, plus GPU time for keeping AI upscaling models free for everyone.
                 </p>
 
-                <div class="flex flex-wrap gap-6 justify-center">
-                    <a href="https://ko-fi.com/kim20913944" target="_blank" rel="noopener" class="group p-8 bg-pink-500/10 border border-pink-500/30 rounded-2xl hover:bg-pink-500/20 transition-all duration-300 w-full sm:w-auto sm:min-w-[280px]">
-                        <div class="w-16 h-16 mx-auto mb-4 bg-pink-500/20 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
-                            <i data-feather="coffee" class="w-8 h-8 text-pink-400"></i>
+                <div class="grid sm:grid-cols-2 gap-6 mb-6">
+                    <a href="https://www.patreon.com/c/sparkles1/membership" target="_blank" rel="noopener" class="group surface-card rounded-2xl p-7 text-left hover:-translate-y-1 transition-all">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-red-500/15 border border-red-400/30 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-red-400" fill="currentColor" viewBox="0 0 24 24"><path d="M22.957 7.21c-.004-3.064-2.391-5.576-5.191-6.482-3.478-1.125-8.064-.962-11.384.604C2.357 3.231 1.093 7.391 1.046 11.54c-.039 3.411.302 12.396 5.369 12.46 3.765.047 4.326-4.804 6.068-7.141 1.24-1.662 2.836-2.132 4.801-2.618 3.376-.836 5.678-3.501 5.673-7.031Z"/></svg>
+                            </div>
+                            <i data-feather="arrow-up-right" class="w-5 h-5 text-gray-500 group-hover:text-sparkle-300 transition-colors"></i>
                         </div>
-                        <h3 class="text-xl font-bold text-gray-100 mb-2">Ko-fi</h3>
-                        <p class="text-gray-400 text-sm">Buy me a coffee and support my work!</p>
+                        <h3 class="text-xl font-bold text-white mb-1.5">Patreon</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">Monthly support with Fallout 4 RTX early access builds and 4K path-traced wallpapers.</p>
                     </a>
 
-                    <a href="https://www.patreon.com/c/sparkles1" target="_blank" rel="noopener" class="group p-8 bg-red-500/10 border border-red-500/30 rounded-2xl hover:bg-red-500/20 transition-all duration-300 w-full sm:w-auto sm:min-w-[280px]">
-                        <div class="w-16 h-16 mx-auto mb-4 bg-red-500/20 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
-                            <svg class="w-7 h-7 text-red-400" fill="currentColor" viewBox="0 0 24 24"><path d="M22.957 7.21c-.004-3.064-2.391-5.576-5.191-6.482-3.478-1.125-8.064-.962-11.384.604C2.357 3.231 1.093 7.391 1.046 11.54c-.039 3.411.302 12.396 5.369 12.46 3.765.047 4.326-4.804 6.068-7.141 1.24-1.662 2.836-2.132 4.801-2.618 3.376-.836 5.678-3.501 5.673-7.031Z"/></svg>
+                    <a href="https://ko-fi.com/kim20913944" target="_blank" rel="noopener" class="group surface-card rounded-2xl p-7 text-left hover:-translate-y-1 transition-all">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-sparkle-400/15 border border-sparkle-300/30 flex items-center justify-center">
+                                <img src="resources/kofi_symbol.svg" alt="Ko-fi" class="w-6 h-6">
+                            </div>
+                            <i data-feather="arrow-up-right" class="w-5 h-5 text-gray-500 group-hover:text-sparkle-300 transition-colors"></i>
                         </div>
-                        <h3 class="text-xl font-bold text-gray-100 mb-2">Patreon</h3>
-                        <p class="text-gray-400 text-sm">Monthly support, with 4K wallpapers as a thank-you.</p>
+                        <h3 class="text-xl font-bold text-white mb-1.5">Ko-fi</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">One-time tips or memberships, including Fallout 4 RTX early access tiers.</p>
                     </a>
                 </div>
 
-                <!-- Litecoin Support -->
-                <div class="mt-8 p-6 bg-blue-500/10 border border-blue-500/30 rounded-2xl">
-                    <div class="w-14 h-14 mx-auto mb-4 bg-blue-500/20 rounded-full flex items-center justify-center">
-                        <span class="text-3xl font-bold text-blue-400">Ł</span>
+                <!-- Compact Litecoin Bar -->
+                <div class="surface-card rounded-2xl p-5 flex flex-col sm:flex-row items-center justify-between gap-4 text-left">
+                    <div class="flex items-center gap-3.5 min-w-0">
+                        <div class="w-10 h-10 rounded-full bg-vapor-400/15 border border-vapor-400/30 flex items-center justify-center shrink-0">
+                            <span class="text-lg font-bold text-vapor-300">&#321;</span>
+                        </div>
+                        <div class="min-w-0">
+                            <p class="text-sm font-semibold text-white">Litecoin (LTC)</p>
+                            <code id="ltc-address" class="block text-xs font-mono-code text-vapor-300 truncate max-w-[260px] sm:max-w-md select-all">ltc1qhcg3flgj45d2sr9u5zwkcu76txhgu7mptjwl6t</code>
+                        </div>
                     </div>
-                
-                    <h3 class="text-xl font-bold text-gray-100 mb-2">Litecoin (LTC)</h3>
-                    <p class="text-gray-400 text-sm mb-4">Prefer cryptocurrency? You can also support my work with Litecoin!</p>
-                
-                    <code class="block mx-auto max-w-xl p-4 bg-gray-900/60 rounded-lg text-blue-300 text-sm break-all select-all">
-                        ltc1qhcg3flgj45d2sr9u5zwkcu76txhgu7mptjwl6t
-                    </code>
-                
-                    <p class="text-gray-500 text-xs mt-3">Select the address above to copy it into your wallet.</p>
+                    <button type="button" id="copy-ltc-btn" class="shrink-0 px-4 py-2 rounded-lg bg-white/5 hover:bg-white/10 border border-white/15 text-xs font-semibold text-gray-200 transition-colors cursor-pointer">
+                        Copy Address
+                    </button>
                 </div>
-            </div>
-        </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="py-20 lg:py-32 bg-gray-950 reveal">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                <h2 class="text-3xl sm:text-4xl font-bold mb-6">
-                    Get in <span class="text-primary-400">Touch</span>
-                </h2>
-                <p class="text-gray-400 text-lg mb-10">
-                    Have questions or want to chat? Feel free to reach out!
-                </p>
-
-                <div class="flex justify-center">
-                    <div class="p-8 bg-gray-800/50 border border-gray-700 rounded-2xl hover:border-primary-500/50 transition-all duration-300 w-full sm:w-auto sm:min-w-[280px]">
-                        <div class="w-16 h-16 mx-auto mb-4 bg-indigo-500/20 rounded-full flex items-center justify-center">
-                            <i data-feather="message-circle" class="w-8 h-8 text-indigo-400"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-gray-100 mb-2">Discord</h3>
-                        <p class="text-primary-400 text-lg font-mono">kim2091</p>
+                <!-- Contact Strip -->
+                <div id="contact" class="mt-14 pt-12 border-t border-white/10 scroll-mt-24">
+                    <p class="text-sm text-gray-400 mb-3">Questions or want to get in touch?</p>
+                    <div class="inline-flex flex-wrap items-center justify-center gap-4 px-6 py-3.5 rounded-2xl bg-surface border border-white/10">
+                        <span class="inline-flex items-center gap-2 text-sm text-gray-300">
+                            <i data-feather="message-circle" class="w-4 h-4 text-sparkle-300"></i>
+                            Discord: <strong class="font-mono-code text-white">kim2091</strong>
+                        </span>
+                        <span class="text-gray-600 hidden sm:inline">|</span>
+                        <a href="https://bsky.app/profile/itssparkles.bsky.social" target="_blank" rel="noopener" class="text-sm text-sky-400 hover:text-sky-300 font-medium">
+                            @itssparkles.bsky.social
+                        </a>
                     </div>
                 </div>
             </div>
@@ -642,50 +798,55 @@
     </main>
 
     <!-- Footer -->
-    <footer class="bg-gray-950 border-t border-gray-800">
+    <footer class="bg-obsidian border-t border-white/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
             <div class="flex flex-col md:flex-row items-center justify-between gap-6">
                 <div class="text-center md:text-left">
-                    <p class="text-lg font-bold">sparkles <span class="text-primary-400">✨</span></p>
-                    <p class="text-gray-500 text-sm">AI upscaling, restoration & Remix Plus development.</p>
+                    <p class="inline-flex items-center gap-1.5">
+                        <span class="font-display italic text-xl font-semibold text-white">sparkles</span>
+                        <span class="text-sparkle-300 text-sm">✨</span>
+                        <span class="text-gray-500 text-xs font-mono-code">/ Kim2091</span>
+                    </p>
+                    <p class="text-gray-500 text-sm mt-1">Path-traced game mods, Remix Plus, and ethical AI upscaling.</p>
                 </div>
-                <div class="flex gap-6 text-sm text-gray-400">
-                    <a href="#about" class="hover:text-primary-400 transition-colors">About</a>
-                    <a href="#gallery" class="hover:text-primary-400 transition-colors">Gallery</a>
-                    <a href="#projects" class="hover:text-primary-400 transition-colors">Projects</a>
-                    <a href="#contact" class="hover:text-primary-400 transition-colors">Contact</a>
+                <div class="flex flex-wrap justify-center gap-6 text-sm text-gray-400">
+                    <a href="#mods" class="hover:text-sparkle-300 transition-colors">Game Mods</a>
+                    <a href="#remix-plus" class="hover:text-sparkle-300 transition-colors">Remix Plus</a>
+                    <a href="#gallery" class="hover:text-sparkle-300 transition-colors">Gallery</a>
+                    <a href="#ai-tools" class="hover:text-sparkle-300 transition-colors">AI &amp; Tools</a>
+                    <a href="#community" class="hover:text-sparkle-300 transition-colors">Community</a>
                 </div>
-                <div class="flex gap-4">
-                    <a href="https://github.com/Kim2091" target="_blank" rel="noopener" class="text-gray-500 hover:text-white transition-colors" title="GitHub">
+                <div class="flex items-center gap-4">
+                    <a href="https://github.com/Kim2091" target="_blank" rel="noopener" class="text-gray-500 hover:text-white transition-colors" title="GitHub" aria-label="GitHub">
                         <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
                     </a>
-                    <a href="https://bsky.app/profile/itssparkles.bsky.social" target="_blank" rel="noopener" class="text-gray-500 hover:text-white transition-colors" title="Bluesky" aria-label="Bluesky">
+                    <a href="https://bsky.app/profile/itssparkles.bsky.social" target="_blank" rel="noopener" class="text-gray-500 hover:text-sky-400 transition-colors" title="Bluesky" aria-label="Bluesky">
                         <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg>
                     </a>
-                    <a href="https://www.youtube.com/@Kim2091" target="_blank" rel="noopener" class="text-gray-500 hover:text-white transition-colors" title="YouTube" aria-label="YouTube">
+                    <a href="https://www.youtube.com/@Kim2091" target="_blank" rel="noopener" class="text-gray-500 hover:text-red-400 transition-colors" title="YouTube" aria-label="YouTube">
                         <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
                     </a>
-                    <a href="https://huggingface.co/Kim2091" target="_blank" rel="noopener" class="text-gray-500 hover:text-white transition-colors" title="Hugging Face">
+                    <a href="https://huggingface.co/Kim2091" target="_blank" rel="noopener" class="text-gray-500 hover:text-wasteland-300 transition-colors" title="Hugging Face" aria-label="Hugging Face">
                         <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
                     </a>
-                    <a href="https://ko-fi.com/kim20913944" target="_blank" rel="noopener" title="Ko-fi">
+                    <a href="https://ko-fi.com/kim20913944" target="_blank" rel="noopener" title="Ko-fi" aria-label="Ko-fi">
                         <img src="resources/kofi_symbol.svg" alt="Ko-fi" class="w-5 h-5 opacity-60 hover:opacity-100 transition-opacity">
                     </a>
-                    <a href="https://www.patreon.com/c/sparkles1" target="_blank" rel="noopener" class="text-gray-500 hover:text-white transition-colors" title="Patreon">
+                    <a href="https://www.patreon.com/c/sparkles1/membership" target="_blank" rel="noopener" class="text-gray-500 hover:text-red-400 transition-colors" title="Patreon" aria-label="Patreon">
                         <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M22.957 7.21c-.004-3.064-2.391-5.576-5.191-6.482-3.478-1.125-8.064-.962-11.384.604C2.357 3.231 1.093 7.391 1.046 11.54c-.039 3.411.302 12.396 5.369 12.46 3.765.047 4.326-4.804 6.068-7.141 1.24-1.662 2.836-2.132 4.801-2.618 3.376-.836 5.678-3.501 5.673-7.031Z"/></svg>
                     </a>
                 </div>
             </div>
-            <p class="text-center text-gray-600 text-sm mt-8">© 2026 sparkles ✨ (Kim2091)</p>
+            <p class="text-center text-gray-600 text-xs mt-8">&copy; 2026 sparkles ✨ (Kim2091)</p>
         </div>
     </footer>
 
     <!-- Lightbox -->
     <div id="lightbox" class="hidden" role="dialog" aria-modal="true" aria-label="Image viewer">
         <div id="lightbox-backdrop"></div>
-        <button id="lightbox-close" aria-label="Close image viewer"><i data-feather="x" class="w-7 h-7"></i></button>
-        <button id="lightbox-prev" aria-label="Previous image"><i data-feather="chevron-left" class="w-8 h-8"></i></button>
-        <button id="lightbox-next" aria-label="Next image"><i data-feather="chevron-right" class="w-8 h-8"></i></button>
+        <button type="button" id="lightbox-close" aria-label="Close image viewer"><i data-feather="x" class="w-6 h-6"></i></button>
+        <button type="button" id="lightbox-prev" aria-label="Previous image"><i data-feather="chevron-left" class="w-7 h-7"></i></button>
+        <button type="button" id="lightbox-next" aria-label="Next image"><i data-feather="chevron-right" class="w-7 h-7"></i></button>
         <figure>
             <img id="lightbox-img" src="" alt="">
             <figcaption id="lightbox-caption"></figcaption>
